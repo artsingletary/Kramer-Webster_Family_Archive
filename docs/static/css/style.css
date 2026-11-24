@@ -681,7 +681,6 @@ footer {
     margin: 0 auto 15px;
 }
 
-
 /* Direct Ancestor Highlighting */
 
 .direct-ancestor-star {
@@ -701,4 +700,22 @@ footer {
 
 .family-list li[hidden] {
     display: none;
+}
+/* --------------------------------------------------
+   Cemetery Location and Directions
+-------------------------------------------------- */
+
+.cemetery-location {
+    margin: 1.5rem 0 2rem;
+}
+
+.cemetery-location iframe {
+    display: block;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.cemetery-location a {
+    display: inline-block;
+    margin-top: 0.25rem;
 }

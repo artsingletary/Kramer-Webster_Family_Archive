@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-HEEEWCFZD1";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("kramer-webster-analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("kramer-webster-analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Saint Paul's United Methodist Church Cemetery | Kramer-Webster Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Kramer-Webster Family Archive</h1>
+
+        <p>
+            Preserving the history, photographs, records, and stories
+            of the Kramer and Webster families across generations.
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+    </nav>
+
+    <main>
+        <h2>Saint Paul's United Methodist Church Cemetery</h2>
+
+        <p>
+            Wenona,
+            Somerset County,
+            Maryland
+        </p>
+
+        
+        <p>Saint Paul's United Methodist Church Cemetery is located in the community of Wenona on Deal Island in Somerset County, Maryland, and is the burial place of numerous members of the Daniel and Webster families and their extended relatives.</p>
+        
+
+        
+        <section class="cemetery-location">
+            <h3>Location &amp; Directions</h3>
+
+            
+            <p>
+                <strong>Address:</strong>
+                Wenona, MD
+            </p>
+            
+
+            
+            <iframe
+                title="Map showing Saint Paul's United Methodist Church Cemetery"
+                src="https://www.google.com/maps?q=38.13538,-75.95179&amp;z=15&amp;output=embed"
+                width="100%"
+                height="350"
+                style="border:0; border-radius:8px;"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+            <p>
+                <a href="https://www.google.com/maps/dir/?api=1&amp;destination=38.13538,-75.95179"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Get Directions in Google Maps
+                </a>
+            </p>
+            
+
+            
+            <p>
+                <a href="https://www.findagrave.com/cemetery/2386435/saint-paul's-united-methodist-church-cemetery"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Cemetery on Find a Grave
+                </a>
+            </p>
+            
+        </section>
+        
+
+        <h3>Family Members Buried or Memorialized Here</h3>
+
+        
+        <ul class="family-list">
+            
+            <li>
+
+	
+    		Juanita Webster Adams
+
+    		
+        		— 1930–2020
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/217583282/juanita-adams">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 1x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Audrey Jeanette Daniels Benton
+
+    		
+        		— 1921–2010
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/66088972/audrey-j-benton">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		John Lawrence Collier Sr.
+
+    		
+        		— 1918–1969
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/68188664/john_lawrence-collier">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>Husband of 3rd Cousin 1x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Mildred F. Daniels Collier
+
+    		
+        		— 1919–2009
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/68075543/mildred_f-collier">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 1x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		James Samuel Corbett
+
+    		
+        		— 1905–1959
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/72545118/james_samuel-corbett">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Pearl Lillian Daniels Curtis
+
+    		
+        		— 1893–1978
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/179653798/pearl_curtis">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>1st Cousin 3x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Arthur Stanley Daniels Jr.
+
+    		
+        		— 1921–2017
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/180331289/arthur_stanley_daniels">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 1x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Arthur Stanley Daniels Sr.
+
+    		
+        		— 1891–1981
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/67540278/arthur_s_daniels">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Great Granduncle</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Earle Brown Daniels
+
+    		
+        		— 1925–2000
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/73019900/earl_b_daniels">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Frank Brown Daniels
+
+    		
+        		— 1901–1990
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/68883800/frank_b_daniels">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>1st Cousin 3x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Maud Estell Corbett DeVaughn
+
+    		
+        		— 1898–1969
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/68355742/maud_estell-devaughn">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Ruth Brown Haslam
+
+    		
+        		— 1907–1994
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/111743944/ruth_haslam">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Roger Hoffman Sr.
+
+    		
+        		— 1913–1955
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/76470789/roger_hoffman">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Stanley James Hoffman Sr.
+
+    		
+        		— 1887–1971
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/102403484/stanley_j_hoffman">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Woodrow Wilson Hoffman
+
+    		
+        		— 1921–2010
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/66402149/w-wilson-hoffman">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Addie H. Webster
+
+    		
+        		— 1896–1980
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/283765853/addie-m-webster">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 1x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Clifton Walter Webster
+
+    		
+        		— 1897–1987
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/78846472/clifton-w-webster">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Elizabeth Collier Webster
+
+    		
+        		— 1909–1988
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/67292006/elizabeth-webster">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Julia T. Horseman Webster
+
+    		
+        		— 1897–1977
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/74684132/julia_webster">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Leon David Webster Sr.
+
+    		
+        		— 1891–1962
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/74684093/leon_d_webster">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Ralph James Webster
+
+    		
+        		— 1911–1989
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/90749191/ralph_j_webster">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Rosa Lee Tawes Webster
+
+    		
+        		— 1888–1974
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/68080338/rosa-lee-webster">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Perry Franklin White Sr.
+
+    		
+        		— 1880–1945
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/64545839/perry_f-white">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+        </ul>
+        
+
+        <p>
+            <a href="../cemeteries.html">Return to Cemetery Directory</a>
+        </p>
+    </main>
+
+    <footer>
+        <p>Kramer-Webster Family Archive</p>
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+    </footer>
+
+</body>
+</html>

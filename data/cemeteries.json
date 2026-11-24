@@ -6,8 +6,11 @@
     "county": "Somerset",
     "state": "Maryland",
     "country": "USA",
+    "address": "Deal Island, MD",
+    "latitude": 38.15500,
+    "longitude": -75.94830,
     "description": "Historic cemetery associated with St. John's Methodist Episcopal Church and Joshua Thomas Chapel on Deal Island.",
-    "findagrave_url": "",
+    "findagrave_url": "https://www.findagrave.com/cemetery/81505/saint-johns-cemetery",
     "burials": [
       {
         "name": "Agnes Lee Anderson",
@@ -636,5 +639,978 @@
         "note": "1st Cousin 4x Removed"
       }
     ]
-  }
+  },
+
+  {
+    "id": "hauptfriedhof-wurzburg",
+    "name": "Hauptfriedhof Würzburg",
+    "city": "Würzburg",
+    "county": "",
+    "state": "Bavaria",
+    "country": "Germany",
+    "address": "Martin-Luther-Straße 18, 97072 Würzburg, Deutschland",
+    "latitude": 49.79683,
+    "longitude": 9.94696,
+    "description": "Hauptfriedhof Würzburg is the main cemetery in Würzburg, Bavaria, Germany.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/2204207/hauptfriedhof-w%C3%BCrzburg",
+    "burials": [
+    {
+        "name": "Karl Beck",
+        "last_name": "Beck",
+        "years": "1911–1978",
+        "findagrave_url": "https://www.findagrave.com/memorial/139321718/karl_beck",
+        "note": "Husband of Grandaunt"
+    },
+    {
+        "name": "Louise Wilhelmine Kramer Beck",
+        "last_name": "Beck",
+        "years": "1911–2008",
+        "findagrave_url": "https://www.findagrave.com/memorial/138830108/louise_wilhelmine_beck",
+        "note": "Grandaunt"
+    },
+    {
+        "name": "Sebastian Beck",
+        "last_name": "Beck",
+        "years": "1857–1942",
+        "findagrave_url": "https://www.findagrave.com/memorial/139331283/sebastian_beck",
+        "note": "Father-in-Law of Grandaunt"
+    },
+    {
+        "name": "Babette Kramer",
+        "last_name": "Kramer",
+        "years": "1869–1945",
+        "findagrave_url": "https://www.findagrave.com/memorial/138791093/babette_kramer",
+        "note": "Wife of Great Grandfather"
+    },
+    {
+        "name": "Johannes Adam \"Hans\" Kramer",
+        "last_name": "Kramer",
+        "years": "1877–1947",
+        "findagrave_url": "https://www.findagrave.com/memorial/99845091/johannes_%22hans%22_adam_kramer",
+        "note": "Great Grandfather"
+    },
+    {
+        "name": "Margaretha Meyer Kramer",
+        "last_name": "Kramer",
+        "years": "1843–1929",
+        "findagrave_url": "https://www.findagrave.com/memorial/138790686/margaretha_kramer",
+        "note": "2nd Great Grandmother"
+    },
+    {
+        "name": "Gretel Kramer Lazarus",
+        "last_name": "Lazarus",
+        "years": "1907–1989",
+        "findagrave_url": "https://www.findagrave.com/memorial/138791592/gretel_lazarus",
+        "note": "Grandaunt"
+    },
+    {
+        "name": "Karl Lazarus",
+        "last_name": "Lazarus",
+        "years": "1903–1995",
+        "findagrave_url": "https://www.findagrave.com/memorial/138792132/karl_lazarus",
+        "note": "Husband of Grandaunt"
+    },
+    {
+        "name": "Wilhelmina \"Heli\" Lazarus",
+        "last_name": "Lazarus",
+        "years": "1936–2008",
+        "findagrave_url": "https://www.findagrave.com/memorial/138792484/wilhelmina_lazarus",
+        "note": "1st Cousin 1x Removed"
+    }
+  ]
+ },
+ {
+    "id": "loudon-park-cemetery",
+    "name": "Loudon Park Cemetery",
+    "city": "Baltimore",
+    "county": "",
+    "state": "Maryland",
+    "country": "USA",
+    "address": "3620 Wilkens Avenue, Baltimore, MD",
+    "latitude": 39.27660,
+    "longitude": -76.67960,
+    "description": "Established in 1853, Loudon Park Cemetery is a historic, privately owned cemetery in Baltimore, Maryland. It was originally established on a portion of the Loudon estate and is adjacent to Loudon Park National Cemetery.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/1973902/loudon-park-cemetery",
+    "burials": [
+      {
+            "name": "James Fairfax Daniel Jr.",
+            "last_name": "Daniel",
+            "years": "1885–1915",
+            "findagrave_url": "https://www.findagrave.com/memorial/179487972/james_fairfax_daniel",
+            "note": "2nd Great Grandfather"
+        },
+        {
+            "name": "Mary Elizabeth Vain Daniel",
+            "last_name": "Daniel",
+            "years": "1884–1963",
+            "findagrave_url": "https://www.findagrave.com/memorial/183209395/mary-e-daniel",
+            "note": "Wife of Great Granduncle"
+        },
+        {
+            "name": "Esther Irene Webster Elliott",
+            "last_name": "Elliott",
+            "years": "1908–1976",
+            "findagrave_url": "https://www.findagrave.com/memorial/242327750/esther-irene-elliott",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Ella R. Horseman Landon",
+            "last_name": "Landon",
+            "years": "1871–1927",
+            "findagrave_url": "https://www.findagrave.com/memorial/242387456/ella_r-landon",
+            "note": "2nd Cousin 3x Removed"
+        },
+        {
+            "name": "Elizabeth Wilson LeCates",
+            "last_name": "LeCates",
+            "years": "1856–1914",
+            "findagrave_url": "https://www.findagrave.com/memorial/50730139/elizabeth_lecates",
+            "note": "1st Cousin 4x Removed"
+        },
+        {
+            "name": "Flossie Belle Webster McDowell",
+            "last_name": "McDowell",
+            "years": "1923–2000",
+            "findagrave_url": "https://www.findagrave.com/memorial/115342382/flossie_belle-mcdowell",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Biddie Daniel Mister",
+            "last_name": "Mister",
+            "years": "1824–1904",
+            "findagrave_url": "https://www.findagrave.com/memorial/202660471/biddie-mister",
+            "note": "3rd Great Aunt"
+        },
+        {
+            "name": "George H. Smearman",
+            "last_name": "Smearman",
+            "years": "1902–1931",
+            "findagrave_url": "https://www.findagrave.com/memorial/166723394/george-henry-smearman",
+            "note": "1st Cousin 2x Removed"
+        },
+        {
+            "name": "Frederick Granville Vetra",
+            "last_name": "Vetra",
+            "years": "1896–1978",
+            "findagrave_url": "https://www.findagrave.com/memorial/206282888/frederick-vetra",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Mollie Sarah Vetra",
+            "last_name": "Vetra",
+            "years": "1894–1983",
+            "findagrave_url": "https://www.findagrave.com/memorial/206282904/mollie-s-vetra",
+            "note": "3rd Cousin 2x Removed"
+        }
+    ]
+},
+{
+    "id": "moreland-memorial-park",
+    "name": "Moreland Memorial Park",
+    "city": "Parkville",
+    "county": "Baltimore",
+    "state": "Maryland",
+    "country": "USA",
+    "address": "1601 Taylor Ave, Parkville, MD 21234",
+    "latitude": 39.38183,
+    "longitude": -76.56258,
+    "description": "Moreland Memorial Park is located in Parkville, Baltimore County, Maryland, and is the burial place of numerous members of the Webster and Daniel families and their relatives.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/81199",
+    "burials": [
+        {
+            "name": "Elizabeth Alice \"Libby\" McFadden Adams",
+            "last_name": "Adams",
+            "years": "1924–1998",
+            "findagrave_url": "https://www.findagrave.com/memorial/117622311/elizabeth-alice-adams",
+            "note": "Wife of 1st Cousin 1x Removed"
+        },
+        {
+            "name": "Florence Melson Webster Adams",
+            "last_name": "Adams",
+            "years": "1904–1979",
+            "findagrave_url": "https://www.findagrave.com/memorial/97624090/florence-melson-adams",
+            "note": "Grandaunt"
+        },
+        {
+            "name": "Kenneth Webster Adams Sr.",
+            "last_name": "Adams",
+            "years": "1930–1976",
+            "findagrave_url": "https://www.findagrave.com/memorial/109738304/kenneth_webster_adams",
+            "note": "1st Cousin 1x Removed"
+        },
+        {
+            "name": "Kenneth Webster Adams Jr.",
+            "last_name": "Adams",
+            "years": "1959–1961",
+            "findagrave_url": "https://www.findagrave.com/memorial/109738555/kenneth_webster_adams",
+            "note": "2nd Cousin"
+        },
+        {
+            "name": "Vernon Lee Adams Sr.",
+            "last_name": "Adams",
+            "years": "1899–1974",
+            "findagrave_url": "https://www.findagrave.com/memorial/106463635/vernon_lee_adams",
+            "note": "Husband of Grandaunt"
+        },
+        {
+            "name": "Vernon Lee Adams Jr.",
+            "last_name": "Adams",
+            "years": "1923–2010",
+            "findagrave_url": "https://www.findagrave.com/memorial/117622015/vernon_lee_adams",
+            "note": "1st Cousin 1x Removed"
+        },
+        {
+            "name": "Anna Wilson Daniel Drake",
+            "last_name": "Drake",
+            "years": "1888–1957",
+            "findagrave_url": "https://www.findagrave.com/memorial/256811845/anna_wilson_drake",
+            "note": "Great Grandaunt"
+        },
+        {
+            "name": "Roscoe Conklin Drake",
+            "last_name": "Drake",
+            "years": "1884–1965",
+            "findagrave_url": "https://www.findagrave.com/memorial/256811844/roscoe_conklin_drake",
+            "note": "Husband of Great Grandaunt"
+        },
+        {
+            "name": "Robert Fitch",
+            "last_name": "Fitch",
+            "years": "1945–Present",
+            "findagrave_url": "https://www.findagrave.com/memorial/262291860/robert_fitch",
+            "note": "Husband of 2nd Cousin; memorial listing, burial not confirmed"
+        },
+        {
+            "name": "Terry Lynn Adams Fitch",
+            "last_name": "Fitch",
+            "years": "1948–2015",
+            "findagrave_url": "https://www.findagrave.com/memorial/262273303/terry_lynn_fitch",
+            "note": "2nd Cousin"
+        },
+        {
+            "name": "Elva May Alexander Jackson",
+            "last_name": "Jackson",
+            "years": "1897–1961",
+            "findagrave_url": "https://www.findagrave.com/memorial/118388383/elva_may_jackson",
+            "note": "Mother-in-Law of Grandaunt"
+        },
+        {
+            "name": "Joseph Lawrence Jackson Sr.",
+            "last_name": "Jackson",
+            "years": "1896–1961",
+            "findagrave_url": "https://www.findagrave.com/memorial/118388302/joseph_lawrence_jackson",
+            "note": "Father-in-Law of Grandaunt"
+        },
+        {
+            "name": "Joseph Lawrence Jackson Jr.",
+            "last_name": "Jackson",
+            "years": "1918–1992",
+            "findagrave_url": "https://www.findagrave.com/memorial/106463109/joseph-lawrence-jackson",
+            "note": "Husband of Grandaunt",
+            "person_id": "joseph-lawrence-jackson-1918"
+        },
+        {
+            "name": "Mary Catherine Webster Jackson",
+            "last_name": "Jackson",
+            "years": "1916–1995",
+            "findagrave_url": "https://www.findagrave.com/memorial/97625231/mary_catherine_jackson",
+            "note": "Grandaunt",
+            "person_id": "mary-catherine-webster"
+        },
+        {
+            "name": "Katherine W. Daniel Jester",
+            "last_name": "Jester",
+            "years": "1883–1944",
+            "findagrave_url": "https://www.findagrave.com/memorial/128720571/katherine_w_jester",
+            "note": "Great Grandaunt"
+        },
+        {
+            "name": "John Vernon Lentz",
+            "last_name": "Lentz",
+            "years": "1927–2009",
+            "findagrave_url": "https://www.findagrave.com/memorial/130969530/john-vernon-lentz",
+            "note": "Husband of 1st Cousin 1x Removed"
+        },
+        {
+            "name": "Shirley Elizabeth Webster Lentz",
+            "last_name": "Lentz",
+            "years": "1927–2018",
+            "findagrave_url": "https://www.findagrave.com/memorial/130968664/shirley-elizabeth-lentz",
+            "note": "1st Cousin 1x Removed"
+        },
+        {
+            "name": "Charles Daniel Webster",
+            "last_name": "Webster",
+            "years": "1909–1960",
+            "findagrave_url": "https://www.findagrave.com/memorial/97624866/charles-daniel-webster",
+            "note": "Granduncle"
+        },
+        {
+            "name": "Ethel Pauline Stansbury Webster",
+            "last_name": "Webster",
+            "years": "1901–1987",
+            "findagrave_url": "https://www.findagrave.com/memorial/116677119/ethel-pauline-webster",
+            "note": "Wife of Granduncle"
+        },
+        {
+            "name": "Eugene Lee Webster",
+            "last_name": "Webster",
+            "years": "1921–1998",
+            "findagrave_url": "https://www.findagrave.com/memorial/97626018/eugene-lee-webster",
+            "note": "Granduncle"
+        },
+        {
+            "name": "James Wilson Webster Sr.",
+            "last_name": "Webster",
+            "years": "1920–2005",
+            "findagrave_url": "https://www.findagrave.com/memorial/97625479/james-wilson-webster",
+            "note": "Granduncle"
+        },
+        {
+            "name": "James Wilson Webster Jr.",
+            "last_name": "Webster",
+            "years": "1955–1984",
+            "findagrave_url": "https://www.findagrave.com/memorial/106462723/james-wilson-webster",
+            "note": "1st Cousin 1x Removed"
+        },
+        {
+            "name": "Katherine Elizabeth Scheller Webster",
+            "last_name": "Webster",
+            "years": "1928–2013",
+            "findagrave_url": "https://www.findagrave.com/memorial/115974185/katherine-elizabeth-webster",
+            "note": "Wife of Granduncle"
+        },
+        {
+            "name": "Maynard Snead Webster",
+            "last_name": "Webster",
+            "years": "1900–1959",
+            "findagrave_url": "https://www.findagrave.com/memorial/97623854/maynard_snead_webster",
+            "note": "Granduncle"
+        }
+    ]
+},
+{
+    "id": "parkwood-cemetery-and-mausoleum",
+    "name": "Parkwood Cemetery and Mausoleum",
+    "city": "Baltimore",
+    "county": "Baltimore",
+    "state": "Maryland",
+    "country": "USA",
+    "address": "3310 Taylor Avenue, Baltimore, MD 21234",
+    "latitude": 39.36860,
+    "longitude": -76.53280,
+    "description": "Parkwood Cemetery and Mausoleum is located on Taylor Avenue in Baltimore County, Maryland, and is the burial place of several members of the Webster family and their extended relatives.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/81354/parkwood-cemetery-and-mausoleum",
+    "burials": [
+        {
+            "name": "Charles Clifford Cullison Sr.",
+            "last_name": "Cullison",
+            "years": "1887–1946",
+            "findagrave_url": "https://www.findagrave.com/memorial/107815059/charles_clifford_cullison",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "James Drayden Kelly Sr.",
+            "last_name": "Kelly",
+            "years": "1903–1973",
+            "findagrave_url": "https://www.findagrave.com/memorial/118387314/james_dryden_kelly",
+            "note": "1st Cousin 2x Removed"
+        },
+        {
+            "name": "James Dryden Kelly Jr.",
+            "last_name": "Kelly",
+            "years": "1928–1958",
+            "findagrave_url": "https://www.findagrave.com/memorial/118391174/james-dryden-kelly",
+            "note": "2nd Cousin 1x Removed"
+        },
+        {
+            "name": "Marilyn Ruth Kelly Magness",
+            "last_name": "Magness",
+            "years": "1939–1989",
+            "findagrave_url": "https://www.findagrave.com/memorial/118390724/marilyn-ruth-magness",
+            "note": "2nd Cousin 1x Removed"
+        },
+        {
+            "name": "Jeanette Elizabeth \"Nettie\" Kirwan Shores",
+            "last_name": "Shores",
+            "years": "1894–1964",
+            "findagrave_url": "https://www.findagrave.com/memorial/232080850/jeannette_elizabeth-shores",
+            "note": "1st Cousin 3x Removed"
+        },
+        {
+            "name": "Adeline D. Wilson",
+            "last_name": "Wilson",
+            "years": "1863–1939",
+            "findagrave_url": "https://www.findagrave.com/memorial/271321974/adeline_d_wilson",
+            "note": "2nd Great Grandaunt"
+        },
+        {
+            "name": "John Franklin Wilson",
+            "last_name": "Wilson",
+            "years": "1891–1966",
+            "findagrave_url": "https://www.findagrave.com/memorial/27124768/john_franklin_wilson",
+            "note": "1st Cousin 3x Removed"
+        },
+        {
+            "name": "Mary Alphonza Wilson",
+            "last_name": "Wilson",
+            "years": "1863–1897",
+            "findagrave_url": "https://www.findagrave.com/memorial/117088027/mary-alphonza-wilson",
+            "note": "2nd Cousin 3x Removed"
+        },
+        {
+            "name": "Samuel James David Wilson",
+            "last_name": "Wilson",
+            "years": "1853–1936",
+            "findagrave_url": "https://www.findagrave.com/memorial/132742066/samuel_jd_wilson",
+            "note": "2nd Great Granduncle"
+        },
+        {
+            "name": "Theresa L. Wilson",
+            "last_name": "Wilson",
+            "years": "1867–1952",
+            "findagrave_url": "https://www.findagrave.com/memorial/132045499/theresa_l_wilson",
+            "note": "2nd Great Grandaunt"
+        },
+        {
+            "name": "Wilma Lorraine Kelly Willis",
+            "last_name": "Willis",
+            "years": "1930–2017",
+            "findagrave_url": "https://www.findagrave.com/memorial/182620169/wilma_lorraine_willis",
+            "note": "2nd Cousin 1x Removed"
+        }
+    ]
+},
+{
+    "id": "saint-pauls-united-methodist-church-cemetery",
+    "name": "Saint Paul's United Methodist Church Cemetery",
+    "city": "Wenona",
+    "county": "Somerset",
+    "state": "Maryland",
+    "country": "USA",
+    "address": "Wenona, MD",
+    "latitude": 38.13538,
+    "longitude": -75.95179,
+    "description": "Saint Paul's United Methodist Church Cemetery is located in the community of Wenona on Deal Island in Somerset County, Maryland, and is the burial place of numerous members of the Daniel and Webster families and their extended relatives.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/2386435/saint-paul's-united-methodist-church-cemetery",
+    "burials": [
+        {
+            "name": "Juanita Webster Adams",
+            "last_name": "Adams",
+            "years": "1930–2020",
+            "findagrave_url": "https://www.findagrave.com/memorial/217583282/juanita-adams",
+            "note": "3rd Cousin 1x Removed"
+        },
+        {
+            "name": "Audrey Jeanette Daniels Benton",
+            "last_name": "Benton",
+            "years": "1921–2010",
+            "findagrave_url": "https://www.findagrave.com/memorial/66088972/audrey-j-benton",
+            "note": "2nd Cousin 2x Removed"
+        },
+        {
+            "name": "John Lawrence Collier Sr.",
+            "last_name": "Collier",
+            "years": "1918–1969",
+            "findagrave_url": "https://www.findagrave.com/memorial/68188664/john_lawrence-collier",
+            "note": "Husband of 3rd Cousin 1x Removed"
+        },
+        {
+            "name": "Mildred F. Daniels Collier",
+            "last_name": "Collier",
+            "years": "1919–2009",
+            "findagrave_url": "https://www.findagrave.com/memorial/68075543/mildred_f-collier",
+            "note": "3rd Cousin 1x Removed"
+        },
+        {
+            "name": "James Samuel Corbett",
+            "last_name": "Corbett",
+            "years": "1905–1959",
+            "findagrave_url": "https://www.findagrave.com/memorial/72545118/james_samuel-corbett",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Pearl Lillian Daniels Curtis",
+            "last_name": "Curtis",
+            "years": "1893–1978",
+            "findagrave_url": "https://www.findagrave.com/memorial/179653798/pearl_curtis",
+            "note": "1st Cousin 3x Removed"
+        },
+        {
+            "name": "Arthur Stanley Daniels Sr.",
+            "last_name": "Daniels",
+            "years": "1891–1981",
+            "findagrave_url": "https://www.findagrave.com/memorial/67540278/arthur_s_daniels",
+            "note": "2nd Great Granduncle"
+        },
+        {
+            "name": "Arthur Stanley Daniels Jr.",
+            "last_name": "Daniels",
+            "years": "1921–2017",
+            "findagrave_url": "https://www.findagrave.com/memorial/180331289/arthur_stanley_daniels",
+            "note": "3rd Cousin 1x Removed"
+        },
+        {
+            "name": "Earle Brown Daniels",
+            "last_name": "Daniels",
+            "years": "1925–2000",
+            "findagrave_url": "https://www.findagrave.com/memorial/73019900/earl_b_daniels",
+            "note": "2nd Cousin 2x Removed"
+        },
+        {
+            "name": "Frank Brown Daniels",
+            "last_name": "Daniels",
+            "years": "1901–1990",
+            "findagrave_url": "https://www.findagrave.com/memorial/68883800/frank_b_daniels",
+            "note": "1st Cousin 3x Removed"
+        },
+        {
+            "name": "Maud Estell Corbett DeVaughn",
+            "last_name": "DeVaughn",
+            "years": "1898–1969",
+            "findagrave_url": "https://www.findagrave.com/memorial/68355742/maud_estell-devaughn",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Ruth Brown Haslam",
+            "last_name": "Haslam",
+            "years": "1907–1994",
+            "findagrave_url": "https://www.findagrave.com/memorial/111743944/ruth_haslam",
+            "note": "2nd Cousin 2x Removed"
+        },
+        {
+            "name": "Roger Hoffman Sr.",
+            "last_name": "Hoffman",
+            "years": "1913–1955",
+            "findagrave_url": "https://www.findagrave.com/memorial/76470789/roger_hoffman",
+            "note": "2nd Cousin 2x Removed"
+        },
+        {
+            "name": "Stanley James Hoffman Sr.",
+            "last_name": "Hoffman",
+            "years": "1887–1971",
+            "findagrave_url": "https://www.findagrave.com/memorial/102403484/stanley_j_hoffman",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Woodrow Wilson Hoffman",
+            "last_name": "Hoffman",
+            "years": "1921–2010",
+            "findagrave_url": "https://www.findagrave.com/memorial/66402149/w-wilson-hoffman",
+            "note": "2nd Cousin 2x Removed"
+        },
+        {
+            "name": "Addie H. Webster",
+            "last_name": "Webster",
+            "years": "1896–1980",
+            "findagrave_url": "https://www.findagrave.com/memorial/283765853/addie-m-webster",
+            "note": "3rd Cousin 1x Removed"
+        },
+        {
+            "name": "Clifton Walter Webster",
+            "last_name": "Webster",
+            "years": "1897–1987",
+            "findagrave_url": "https://www.findagrave.com/memorial/78846472/clifton-w-webster",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Elizabeth Collier Webster",
+            "last_name": "Webster",
+            "years": "1909–1988",
+            "findagrave_url": "https://www.findagrave.com/memorial/67292006/elizabeth-webster",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Julia T. Horseman Webster",
+            "last_name": "Webster",
+            "years": "1897–1977",
+            "findagrave_url": "https://www.findagrave.com/memorial/74684132/julia_webster",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Leon David Webster Sr.",
+            "last_name": "Webster",
+            "years": "1891–1962",
+            "findagrave_url": "https://www.findagrave.com/memorial/74684093/leon_d_webster",
+            "note": "2nd Cousin 2x Removed"
+        },
+        {
+            "name": "Ralph James Webster",
+            "last_name": "Webster",
+            "years": "1911–1989",
+            "findagrave_url": "https://www.findagrave.com/memorial/90749191/ralph_j_webster",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Rosa Lee Tawes Webster",
+            "last_name": "Webster",
+            "years": "1888–1974",
+            "findagrave_url": "https://www.findagrave.com/memorial/68080338/rosa-lee-webster",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Perry Franklin White Sr.",
+            "last_name": "White",
+            "years": "1880–1945",
+            "findagrave_url": "https://www.findagrave.com/memorial/64545839/perry_f-white",
+            "note": "3rd Cousin 2x Removed"
+        }
+    ]
+},
+{
+    "id": "sunny-ridge-memorial-park",
+    "name": "Sunny Ridge Memorial Park",
+    "city": "Crisfield",
+    "county": "Somerset",
+    "state": "Maryland",
+    "country": "USA",
+    "address": "Crisfield, MD",
+    "latitude": 38.01780,
+    "longitude": -75.81780,
+    "description": "Sunny Ridge Memorial Park is located in Crisfield, Somerset County, Maryland, and is the burial place of members of the Webster, Todd, Kelly, Parks, and Goldsborough families and their extended relatives.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/81673/sunny-ridge-memorial-park",
+    "burials": [
+        {
+            "name": "Ella Harriet Kelley Goldsborough",
+            "last_name": "Goldsborough",
+            "years": "1879–1962",
+            "findagrave_url": "https://www.findagrave.com/memorial/154100732/ella_harriet_goldsborough",
+            "note": "2nd Cousin 3x Removed"
+        },
+        {
+            "name": "Noah Sherwood Kelly",
+            "last_name": "Kelly",
+            "years": "1889–1936",
+            "findagrave_url": "https://www.findagrave.com/memorial/127630810/noah_sherwood-kelly",
+            "note": "2nd Cousin 3x Removed"
+        },
+        {
+            "name": "Mary Alice Todd Parks",
+            "last_name": "Parks",
+            "years": "1896–1983",
+            "findagrave_url": "https://www.findagrave.com/memorial/153381309/mary_alice_parks",
+            "note": "1st Cousin 2x Removed"
+        },
+        {
+            "name": "Susie L. Todd Parks",
+            "last_name": "Parks",
+            "years": "1892–1966",
+            "findagrave_url": "https://www.findagrave.com/memorial/153382797/susie_l_parks",
+            "note": "1st Cousin 2x Removed"
+        },
+        {
+            "name": "Julia Marie Goldsborough Rose",
+            "last_name": "Rose",
+            "years": "1899–1974",
+            "findagrave_url": "https://www.findagrave.com/memorial/154100730/julia-m-goldsborough",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Anna Elizabeth Webster Todd",
+            "last_name": "Todd",
+            "years": "1868–1940",
+            "findagrave_url": "https://www.findagrave.com/memorial/129252087/anna_elizabeth_todd",
+            "note": "Great Grandaunt"
+        },
+        {
+            "name": "George Webster Todd",
+            "last_name": "Todd",
+            "years": "1894–1977",
+            "findagrave_url": "https://www.findagrave.com/memorial/153382792/george_webster_todd",
+            "note": "1st Cousin 2x Removed"
+        },
+        {
+            "name": "Ira Thompson Todd",
+            "last_name": "Todd",
+            "years": "1887–1950",
+            "findagrave_url": "https://www.findagrave.com/memorial/153382787/ira_thompson_todd",
+            "note": "1st Cousin 2x Removed"
+        },
+        {
+            "name": "Major Carroll Todd Jr.",
+            "last_name": "Todd",
+            "years": "1899–1969",
+            "findagrave_url": "https://www.findagrave.com/memorial/129249748/major_carroll_todd",
+            "note": "1st Cousin 2x Removed"
+        }
+    ]
+},
+{
+    "id": "oak-lawn-cemetery",
+    "name": "Oak Lawn Cemetery",
+    "city": "Dundalk",
+    "county": "Baltimore",
+    "state": "Maryland",
+    "country": "USA",
+    "address": "7225 Eastern Avenue, Dundalk, MD 21224",
+    "latitude": 39.28969,
+    "longitude": -76.52458,
+    "description": "Oak Lawn Cemetery is located on Eastern Avenue in Dundalk, Baltimore County, Maryland, and is the burial place of members of the Smearman, Boblitz, Mackie, Pfeifer, and Sopcisak families.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/81311/oak-lawn-cemetery",
+    "burials": [
+        {
+            "name": "John Wesley Boblitz",
+            "last_name": "Boblitz",
+            "years": "1885–1927",
+            "findagrave_url": "https://www.findagrave.com/memorial/44423701/john_wesley-boblitz",
+            "note": "Husband of 1st Cousin 2x Removed"
+        },
+        {
+            "name": "Minnie Smearman Boblitz",
+            "last_name": "Boblitz",
+            "years": "1887–1966",
+            "findagrave_url": "https://www.findagrave.com/memorial/44423758/bob",
+            "note": "1st Cousin 2x Removed"
+        },
+        {
+            "name": "Charlotte \"Lottie\" Smearman Mackie",
+            "last_name": "Mackie",
+            "years": "1892–1943",
+            "findagrave_url": "https://www.findagrave.com/memorial/260847265/charlotte-mackie",
+            "note": "1st Cousin 2x Removed"
+        },
+        {
+            "name": "David Donald Mackie",
+            "last_name": "Mackie",
+            "years": "1893–1973",
+            "findagrave_url": "https://www.findagrave.com/memorial/260847487/david_donald-mackie",
+            "note": "Husband of 1st Cousin 2x Removed"
+        },
+        {
+            "name": "Matilda Grace Mackie Pfeifer",
+            "last_name": "Pfeifer",
+            "years": "1918–2020",
+            "findagrave_url": "https://www.findagrave.com/memorial/221392976/matilda_grace-pfeifer",
+            "note": "2nd Cousin 1x Removed"
+        },
+        {
+            "name": "John Donald \"Donny\" Pfiefer",
+            "last_name": "Pfiefer",
+            "years": "1940–2021",
+            "findagrave_url": "https://www.findagrave.com/memorial/221392724/john-donald-pfeifer",
+            "note": "3rd Cousin"
+        },
+        {
+            "name": "John Smearman",
+            "last_name": "Smearman",
+            "years": "1895–1951",
+            "findagrave_url": "https://www.findagrave.com/memorial/154814476/john-smearman",
+            "note": "1st Cousin 2x Removed"
+        },
+        {
+            "name": "Matilda M. Smearman Sopcisak",
+            "last_name": "Sopcisak",
+            "years": "1900–1956",
+            "findagrave_url": "https://www.findagrave.com/memorial/238667579/matilda_m-sopcisak",
+            "note": "1st Cousin 2x Removed"
+        }
+    ]
+},
+{
+    "id": "woodlawn-cemetery",
+    "name": "Woodlawn Cemetery",
+    "city": "Woodlawn",
+    "county": "Baltimore",
+    "state": "Maryland",
+    "country": "USA",
+    "address": "2130 Woodlawn Drive, Woodlawn, MD 21207",
+    "latitude": 39.32690,
+    "longitude": -76.72330,
+    "description": "Woodlawn Cemetery is located in Woodlawn, Baltimore County, Maryland, and is the burial place of several generations of the Kramer and Webster families, including members of the Daniel, Kelly, and Cullison families.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/81791/woodlawn-cemetery",
+    "burials": [
+        {
+            "name": "Milton Roy Cullison",
+            "last_name": "Cullison",
+            "years": "1885–1942",
+            "findagrave_url": "https://www.findagrave.com/memorial/185997370/milton_roy_cullison",
+            "note": "3rd Cousin 2x Removed"
+        },
+        {
+            "name": "Elizabeth Louisa \"Emma\" Daniel Kelly",
+            "last_name": "Kelly",
+            "years": "1877–1939",
+            "findagrave_url": "https://www.findagrave.com/memorial/112329360/elizabeth_louisa_kelly",
+            "note": "Great Grandaunt"
+        },
+        {
+            "name": "William Edward Kelly",
+            "last_name": "Kelly",
+            "years": "1870–1950",
+            "findagrave_url": "https://www.findagrave.com/memorial/117007449/william_edward_kelly",
+            "note": "Husband of Great Grandaunt"
+        },
+        {
+            "name": "Johannes Adam Kramer",
+            "last_name": "Kramer",
+            "years": "1903–1969",
+            "findagrave_url": "https://www.findagrave.com/memorial/97579156/johannes-adam-kramer",
+            "note": "Grandfather"
+        },
+        {
+            "name": "Sue Catherine Webster Kramer",
+            "last_name": "Kramer",
+            "years": "1902–1993",
+            "findagrave_url": "https://www.findagrave.com/memorial/97577994/susie_%22sue%22_catherine_kramer",
+            "note": "Grandmother"
+        },
+        {
+            "name": "Addie Leola Daniel Webster",
+            "last_name": "Webster",
+            "years": "1881–1922",
+            "findagrave_url": "https://www.findagrave.com/memorial/97580323/addie_leola_webster",
+            "note": "Great Grandmother"
+        },
+        {
+            "name": "Gabriel Snead Webster",
+            "last_name": "Webster",
+            "years": "1871–1939",
+            "findagrave_url": "https://www.findagrave.com/memorial/97580715/gabriel_snead_webster",
+            "note": "Great Grandfather"
+        },
+        {
+            "name": "Lillie Margaret Thomas Webster",
+            "last_name": "Webster",
+            "years": "1881–1943",
+            "findagrave_url": "https://www.findagrave.com/memorial/185858335/lillie_margaret-webster",
+            "note": "3rd Cousin 3x Removed"
+        }
+    ]
+},
+{
+    "id": "green-mount-cemetery",
+    "name": "Green Mount Cemetery",
+    "city": "Baltimore",
+    "county": "",
+    "state": "Maryland",
+    "country": "USA",
+    "address": "1501 Greenmount Avenue, Baltimore, MD 21202",
+    "latitude": 39.30850,
+    "longitude": -76.60649,
+    "description": "Established in 1838, Green Mount Cemetery is a historic cemetery in Baltimore, Maryland. Among those buried here are William Daniel, a Maryland legislator, temperance advocate, and 1884 Prohibition Party candidate for Vice President of the United States, and his wife, Ella Young Guiteau Daniel.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/81033",
+    "burials": [
+        {
+            "name": "Ella Young Guiteau Daniel",
+            "last_name": "Daniel",
+            "years": "1838–1906",
+            "findagrave_url": "https://www.findagrave.com/memorial/186550730/ella_young-daniel",
+            "note": "Wife of 2nd Great Granduncle"
+        },
+        {
+            "name": "William Daniel",
+            "last_name": "Daniel",
+            "years": "1826–1897",
+            "findagrave_url": "https://www.findagrave.com/memorial/186098394/william-daniel",
+            "note": "2nd Great Granduncle",
+            "person_id": "william-daniel-1826"
+        }
+    ]
+},
+{
+    "id": "lick-creek-baptist-church-cemetery",
+    "name": "Lick Creek Baptist Church Cemetery",
+    "city": "Denton",
+    "county": "Davidson",
+    "state": "North Carolina",
+    "country": "USA",
+    "address": "2574 Lick Creek Church Rd, Denton, NC 27239",
+    "latitude": 35.58597,
+    "longitude": -80.19144,
+    "description": "Lick Creek Baptist Church Cemetery is located near Denton in Davidson County, North Carolina, and is the burial place of several generations of the Daniel family and their relatives, including Woodson Daniel Sr. (1782–1830).",
+    "findagrave_url": "https://www.findagrave.com/cemetery/749552/lick-creek-baptist-church-cemetery",
+    "burials": [
+        {
+            "name": "Bettie Genettie Daniel",
+            "last_name": "Daniel",
+            "years": "1859–1875",
+            "findagrave_url": "https://www.findagrave.com/memorial/53982397/bettie_genettie_daniel",
+            "note": "2nd Cousin 4x Removed"
+        },
+        {
+            "name": "Cleveland Lee Daniel",
+            "last_name": "Daniel",
+            "years": "1884–1952",
+            "findagrave_url": "https://www.findagrave.com/memorial/54039518/cleveland_lee_daniel",
+            "note": "3rd Cousin 3x Removed"
+        },
+        {
+            "name": "Henry Clay Daniel",
+            "last_name": "Daniel",
+            "years": "1841–1865",
+            "findagrave_url": "https://www.findagrave.com/memorial/76416803/henry-c-daniel",
+            "note": "2nd Cousin 4x Removed"
+        },
+        {
+            "name": "James Harris Daniel",
+            "last_name": "Daniel",
+            "years": "1845–1908",
+            "findagrave_url": "https://www.findagrave.com/memorial/54043705/james_h_daniel",
+            "note": "2nd Cousin 4x Removed"
+        },
+        {
+            "name": "Thomas H. Daniel",
+            "last_name": "Daniel",
+            "years": "1814–1897",
+            "findagrave_url": "https://www.findagrave.com/memorial/53981360/t-h-daniel",
+            "note": "1st Cousin 5x Removed"
+        },
+        {
+            "name": "Travis Daniel",
+            "last_name": "Daniel",
+            "years": "1806–1952",
+            "findagrave_url": "https://www.findagrave.com/memorial/54065647/travis-daniel",
+            "note": "1st Cousin 5x Removed"
+        },
+        {
+            "name": "Travis G. Leach Daniel",
+            "last_name": "Daniel",
+            "years": "1853–1875",
+            "findagrave_url": "https://www.findagrave.com/memorial/53982373/traveise-g_leach-daniel",
+            "note": "2nd Cousin 4x Removed"
+        },
+        {
+            "name": "William Roby Daniel",
+            "last_name": "Daniel",
+            "years": "1855–1896",
+            "findagrave_url": "https://www.findagrave.com/memorial/53980415/william-roby-daniel",
+            "note": "2nd Cousin 4x Removed"
+        },
+        {
+            "name": "William T. Daniel",
+            "last_name": "Daniel",
+            "years": "1847–1852",
+            "findagrave_url": "https://www.findagrave.com/memorial/76416371/william-t-daniel",
+            "note": "2nd Cousin 4x Removed"
+        },
+        {
+            "name": "Woodson Daniel Sr.",
+            "last_name": "Daniel",
+            "years": "1782–1830",
+            "findagrave_url": "https://www.findagrave.com/memorial/98819527/woodson_daniel",
+            "note": "4th Great Granduncle"
+        },
+        {
+            "name": "Woodson Daniel Jr.",
+            "last_name": "Daniel",
+            "years": "1818–1903",
+            "findagrave_url": "https://www.findagrave.com/memorial/53980464/woodson_daniel",
+            "note": "1st Cousin 5x Removed"
+        },
+        {
+            "name": "Zebulon Vance \"Zeb\" Daniel",
+            "last_name": "Daniel",
+            "years": "1877–1909",
+            "findagrave_url": "https://www.findagrave.com/memorial/54043310/zeb-vance-daniel",
+            "note": "3rd Cousin 3x Removed"
+        },
+        {
+            "name": "Frances \"Fannie\" Daniel Redwine",
+            "last_name": "Redwine",
+            "years": "1808–1894",
+            "findagrave_url": "https://www.findagrave.com/memorial/53981897/frances_redwine",
+            "note": "1st Cousin 5x Removed"
+        }
+    ]
+}
 ]

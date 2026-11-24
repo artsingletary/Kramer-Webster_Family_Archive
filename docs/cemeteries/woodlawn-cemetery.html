@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-HEEEWCFZD1";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("kramer-webster-analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("kramer-webster-analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Woodlawn Cemetery | Kramer-Webster Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Kramer-Webster Family Archive</h1>
+
+        <p>
+            Preserving the history, photographs, records, and stories
+            of the Kramer and Webster families across generations.
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+    </nav>
+
+    <main>
+        <h2>Woodlawn Cemetery</h2>
+
+        <p>
+            Woodlawn,
+            Baltimore County,
+            Maryland
+        </p>
+
+        
+        <p>Woodlawn Cemetery is located in Woodlawn, Baltimore County, Maryland, and is the burial place of several generations of the Kramer and Webster families, including members of the Daniel, Kelly, and Cullison families.</p>
+        
+
+        
+        <section class="cemetery-location">
+            <h3>Location &amp; Directions</h3>
+
+            
+            <p>
+                <strong>Address:</strong>
+                2130 Woodlawn Drive, Woodlawn, MD 21207
+            </p>
+            
+
+            
+            <iframe
+                title="Map showing Woodlawn Cemetery"
+                src="https://www.google.com/maps?q=39.3269,-76.7233&amp;z=15&amp;output=embed"
+                width="100%"
+                height="350"
+                style="border:0; border-radius:8px;"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+            <p>
+                <a href="https://www.google.com/maps/dir/?api=1&amp;destination=39.3269,-76.7233"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Get Directions in Google Maps
+                </a>
+            </p>
+            
+
+            
+            <p>
+                <a href="https://www.findagrave.com/cemetery/81791/woodlawn-cemetery"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Cemetery on Find a Grave
+                </a>
+            </p>
+            
+        </section>
+        
+
+        <h3>Family Members Buried or Memorialized Here</h3>
+
+        
+        <ul class="family-list">
+            
+            <li>
+
+	
+    		Milton Roy Cullison
+
+    		
+        		— 1885–1942
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/185997370/milton_roy_cullison">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 2x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Elizabeth Louisa "Emma" Daniel Kelly
+
+    		
+        		— 1877–1939
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/112329360/elizabeth_louisa_kelly">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>Great Grandaunt</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		William Edward Kelly
+
+    		
+        		— 1870–1950
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/117007449/william_edward_kelly">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>Husband of Great Grandaunt</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Johannes Adam Kramer
+
+    		
+        		— 1903–1969
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/97579156/johannes-adam-kramer">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>Grandfather</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Sue Catherine Webster Kramer
+
+    		
+        		— 1902–1993
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/97577994/susie_%22sue%22_catherine_kramer">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>Grandmother</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Addie Leola Daniel Webster
+
+    		
+        		— 1881–1922
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/97580323/addie_leola_webster">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>Great Grandmother</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Gabriel Snead Webster
+
+    		
+        		— 1871–1939
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/97580715/gabriel_snead_webster">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>Great Grandfather</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Lillie Margaret Thomas Webster
+
+    		
+        		— 1881–1943
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/185858335/lillie_margaret-webster">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 3x Removed</em>
+                    </div>
+                
+            </li>
+            
+        </ul>
+        
+
+        <p>
+            <a href="../cemeteries.html">Return to Cemetery Directory</a>
+        </p>
+    </main>
+
+    <footer>
+        <p>Kramer-Webster Family Archive</p>
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+    </footer>
+
+</body>
+</html>

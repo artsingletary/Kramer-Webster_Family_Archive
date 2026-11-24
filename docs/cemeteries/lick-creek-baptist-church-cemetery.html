@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-HEEEWCFZD1";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("kramer-webster-analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("kramer-webster-analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lick Creek Baptist Church Cemetery | Kramer-Webster Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Kramer-Webster Family Archive</h1>
+
+        <p>
+            Preserving the history, photographs, records, and stories
+            of the Kramer and Webster families across generations.
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+    </nav>
+
+    <main>
+        <h2>Lick Creek Baptist Church Cemetery</h2>
+
+        <p>
+            Denton,
+            Davidson County,
+            North Carolina
+        </p>
+
+        
+        <p>Lick Creek Baptist Church Cemetery is located near Denton in Davidson County, North Carolina, and is the burial place of several generations of the Daniel family and their relatives, including Woodson Daniel Sr. (1782–1830).</p>
+        
+
+        
+        <section class="cemetery-location">
+            <h3>Location &amp; Directions</h3>
+
+            
+            <p>
+                <strong>Address:</strong>
+                2574 Lick Creek Church Rd, Denton, NC 27239
+            </p>
+            
+
+            
+            <iframe
+                title="Map showing Lick Creek Baptist Church Cemetery"
+                src="https://www.google.com/maps?q=35.58597,-80.19144&amp;z=15&amp;output=embed"
+                width="100%"
+                height="350"
+                style="border:0; border-radius:8px;"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+            <p>
+                <a href="https://www.google.com/maps/dir/?api=1&amp;destination=35.58597,-80.19144"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Get Directions in Google Maps
+                </a>
+            </p>
+            
+
+            
+            <p>
+                <a href="https://www.findagrave.com/cemetery/749552/lick-creek-baptist-church-cemetery"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Cemetery on Find a Grave
+                </a>
+            </p>
+            
+        </section>
+        
+
+        <h3>Family Members Buried or Memorialized Here</h3>
+
+        
+        <ul class="family-list">
+            
+            <li>
+
+	
+    		Bettie Genettie Daniel
+
+    		
+        		— 1859–1875
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/53982397/bettie_genettie_daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 4x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Cleveland Lee Daniel
+
+    		
+        		— 1884–1952
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/54039518/cleveland_lee_daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 3x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Henry Clay Daniel
+
+    		
+        		— 1841–1865
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/76416803/henry-c-daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 4x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		James Harris Daniel
+
+    		
+        		— 1845–1908
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/54043705/james_h_daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 4x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Thomas H. Daniel
+
+    		
+        		— 1814–1897
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/53981360/t-h-daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>1st Cousin 5x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Travis Daniel
+
+    		
+        		— 1806–1952
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/54065647/travis-daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>1st Cousin 5x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Travis G. Leach Daniel
+
+    		
+        		— 1853–1875
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/53982373/traveise-g_leach-daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 4x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		William Roby Daniel
+
+    		
+        		— 1855–1896
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/53980415/william-roby-daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 4x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		William T. Daniel
+
+    		
+        		— 1847–1852
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/76416371/william-t-daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>2nd Cousin 4x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Woodson Daniel Jr.
+
+    		
+        		— 1818–1903
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/53980464/woodson_daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>1st Cousin 5x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Woodson Daniel Sr.
+
+    		
+        		— 1782–1830
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/98819527/woodson_daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>4th Great Granduncle</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Zebulon Vance "Zeb" Daniel
+
+    		
+        		— 1877–1909
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/54043310/zeb-vance-daniel">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>3rd Cousin 3x Removed</em>
+                    </div>
+                
+            </li>
+            
+            <li>
+
+	
+    		Frances "Fannie" Daniel Redwine
+
+    		
+        		— 1808–1894
+    		
+	
+
+                
+                    — <a href="https://www.findagrave.com/memorial/53981897/frances_redwine">Find a Grave</a>
+                
+
+                
+                    <div class="cemetery-note">
+                        <em>1st Cousin 5x Removed</em>
+                    </div>
+                
+            </li>
+            
+        </ul>
+        
+
+        <p>
+            <a href="../cemeteries.html">Return to Cemetery Directory</a>
+        </p>
+    </main>
+
+    <footer>
+        <p>Kramer-Webster Family Archive</p>
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+    </footer>
+
+</body>
+</html>
