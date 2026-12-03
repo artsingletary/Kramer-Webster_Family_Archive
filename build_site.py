@@ -808,12 +808,37 @@ for cemetery in cemeteries:
         burials=burials
     )
 
+    # Remove trailing whitespace from generated cemetery HTML only.
+    html = "\n".join(
+        line.rstrip(" \t")
+        for line in html.split("\n")
+    )
+
     output_file = CEMETERIES_DIR / f"{cemetery['id']}.html"
 
     with open(output_file, "w", encoding="utf-8") as file:
         file.write(html)
 
 
+# --------------------------------------------------
+# Clean trailing whitespace from generated HTML
+# --------------------------------------------------
+
+cleaned_files = 0
+
+for html_file in OUTPUT_DIR.rglob("*.html"):
+    original = html_file.read_text(encoding="utf-8")
+
+    cleaned = "\n".join(
+        line.rstrip()
+        for line in original.split("\n")
+    )
+
+    if cleaned != original:
+        html_file.write_text(cleaned, encoding="utf-8")
+        cleaned_files += 1
+
+print(f"Cleaned trailing whitespace in {cleaned_files} HTML files.")
 
 
 # --------------------------------------------------
