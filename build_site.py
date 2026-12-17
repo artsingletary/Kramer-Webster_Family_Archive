@@ -647,6 +647,12 @@ if STORIES_OUTPUT_DIR.exists():
 # Recreate the folder for published stories
 STORIES_OUTPUT_DIR.mkdir(exist_ok=True)
 
+# Build a lookup of sources by ID
+sources_by_id = {
+    source["id"]: source
+    for source in sources
+}
+
 # Generate a page for each published story
 for story in published_stories:
 
@@ -657,9 +663,30 @@ for story in published_stories:
         if person_id in people_by_id
     ]
 
-    # Create a copy so we don't modify stories.json data
+    # Identify historical sources associated with the story
+    story_sources = [
+        sources_by_id[source_id]
+        for source_id in story.get("sources", [])
+        if source_id in sources_by_id
+    ]
+
+    # Create a copy so we don't modify the original story data
     story_data = story.copy()
     story_data["people_details"] = story_people
+    story_data["source_details"] = story_sources
+
+    # Resolve historical sources associated with each section
+    story_data["sections"] = [
+        dict(
+            section,
+            source_details=[
+                sources_by_id[source_id]
+                for source_id in section.get("sources", [])
+                if source_id in sources_by_id
+            ]
+        )
+        for section in story.get("sections", [])
+    ]
 
     # Render the individual story
     html = story_template.render(
@@ -717,12 +744,16 @@ for person in people:
         if relative.get("relationship") == "child"
     ]
 
-
-
     person_sources = get_sources(person["id"])
     siblings = get_siblings(person)
     person_photos = get_photos(person["id"])
     grave_photos = get_grave_photos(person["id"])
+
+    # Find published family stories associated with this person
+    related_stories = [
+        story for story in published_stories
+        if person["id"] in story.get("people", [])
+    ]
 
     # Send all of this information to person.html
     html = person_template.render(
@@ -737,6 +768,7 @@ for person in people:
         photos=person_photos,
         grave_photos=grave_photos,
         cemetery=burial_by_person_id.get(person["id"]),
+        related_stories=related_stories,
     )
 
 

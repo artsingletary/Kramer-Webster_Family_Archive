@@ -56,6 +56,18 @@
             <p>{{ section.text }}</p>
             {% endif %}
 
+            {% if section.source_details %}
+            <ul class="service-documents">
+                {% for source in section.source_details %}
+                {% set files = source.documents | default([]) %}
+                {% if source.file %}{% set files = [source.file] + files %}{% endif %}
+                {% for document in files %}
+                <li><a href="{{ media_url }}/documents/{{ document }}" target="_blank" rel="noopener noreferrer">{{ source.title }}{% if files | length > 1 %} — Document {{ loop.index }}{% endif %}</a></li>
+                {% endfor %}
+                {% endfor %}
+            </ul>
+            {% endif %}
+
             {% if section.photo %}
             <figure>
                 <img src="{{ media_url }}/photos/{{ section.photo }}"
@@ -88,6 +100,46 @@
                 </li>
                 {% endfor %}
             </ul>
+
+        </section>
+        {% endif %}
+
+        <!-- Historical documents and sources -->
+
+        {% if story.source_details %}
+        <section class="story-sources">
+
+            <h3>Historical Documents &amp; Sources</h3>
+
+            <ol>
+                {% for source in story.source_details %}
+                <li>
+                    <strong>{{ source.title }}</strong>
+
+                    {% if source.date %}
+                    <span> — {{ source.date }}</span>
+                    {% endif %}
+
+                    {% if source.description %}
+                    <p>{{ source.description }}</p>
+                    {% endif %}
+
+                    {% for document in source.documents | default([]) %}
+                    <p><a href="{{ media_url }}/documents/{{ document }}" target="_blank" rel="noopener noreferrer">View Document{% if source.documents | length > 1 %} {{ loop.index }}{% endif %}</a></p>
+                    {% endfor %}
+
+                    {% if source.file %}
+                    <p>
+                        <a href="{{ media_url }}/documents/{{ source.file }}"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            View Document
+                        </a>
+                    </p>
+                    {% endif %}
+                </li>
+                {% endfor %}
+            </ol>
 
         </section>
         {% endif %}
