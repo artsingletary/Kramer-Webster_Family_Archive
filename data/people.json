@@ -1360,8 +1360,8 @@
     "death_year": 1947,
     "death_date": null,
     "death_place": null,
-    "father": null,
-    "mother": null,
+    "father": "johannes-kramer-1830",
+    "mother": "margaretha-meyer-1843",
     "spouses": ["anna-wolf-1877"],
     "biography": [
         "Johannes Adam Krämer was born on December 8, 1877, in Mittelsinn, Bavaria, Germany, the son of Johannes Krämer and Margarethe Meyer. His birth and parentage are documented in entry number 6 of the Krämer–Neubert family Ahnenpass. He was of the Evangelical Lutheran faith.",
@@ -1385,8 +1385,8 @@
     "death_year": 1911,
     "death_date": "1911-02-18",
     "death_place": "Würzburg, Bavaria, Germany",
-    "father": null,
-    "mother": null,
+    "father": "johann-michael-wolf-1849",
+    "mother": "dorothea-roth-1854",
     "spouses": [
         "johannes-adam-kramer-1877"
     ],
@@ -1396,6 +1396,106 @@
         "Their son, Adam Johannes Krämer, was born on December 8, 1903, in Schweinfurt, Bavaria, Germany.",
         "Anna died on February 18, 1911, in Würzburg, Bavaria, Germany, at the age of 33. Her son Adam was seven years old at the time of her death. Her burial location and cause of death have not yet been established."
     ]
-}
+},
+{
+    "id": "johannes-kramer-1830",
+    "first_name": "Johannes",
+    "last_name": "Krämer",
+    "family_lines": [
+        "kramer"
+    ],
+    "birth_year": 1830,
+    "birth_date": "1830-07-31",
+    "birth_place": "Mittelsinn, Bavaria, Germany",
+    "death_year": 1900,
+    "death_date": "1900-08-01",
+    "death_place": "Mittelsinn, Bavaria, Germany",
+    "father": null,
+    "mother": null,
+    "spouses": ["margaretha-meyer-1843"],
+    "biography": [
+        "Johannes Krämer was born on July 31, 1830, in Mittelsinn, Bavaria, Germany, the son of Adam Krämer and Dorothea Roth. His birth and parentage are documented in entry number 12 on printed page 14 of the Krämer–Neubert family Ahnenpass. He was of the Evangelical Lutheran faith.",
+        "Johannes married Margarethe Meyer on November 26, 1865, in Mittelsinn. Their marriage is documented in entry 12/13 of the Ahnenpass, which identifies his occupation as Schuhmacher, or shoemaker. Both Johannes and Margarethe were of the Evangelical Lutheran faith.",
+        "Among their children was Johannes Adam Krämer, born in Mittelsinn in 1877, who later worked as a postal secretary.",
+        "Johannes died on August 1, 1900, in Mittelsinn, at the age of 70. His death is recorded in the family Ahnenpass. His burial location and cause of death have not yet been established."
+    ]
+},
+{
+    "id": "margaretha-meyer-1843",
+    "first_name": "Margaretha",
+    "last_name": "Meyer",
+    "family_lines": [
+        "kramer"
+    ],
+    "birth_year": 1843,
+    "birth_date": "1843-10-03",
+    "birth_place": "Mittelsinn, Bavaria, Germany",
+    "death_year": 1929,
+    "death_date": "1929-06-08",
+    "death_place": "Würzburg, Bavaria, Germany",
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "johannes-kramer-1830"
+    ],
+    "biography": [
+        "Margaretha Meyer was born on October 3, 1843, in Mittelsinn, Bavaria, Germany, the daughter of Johannes Meyer and Margaretha Jäger. Her birth and parentage are documented in entry number 13 on printed page 14 of the Krämer–Neubert family Ahnenpass. She was of the Evangelical Lutheran faith.",
+        "Margaretha married Johannes Krämer, a shoemaker, on November 26, 1865, in Mittelsinn. Their marriage is documented in entry 12/13 of the family Ahnenpass.",
+        "Among their children was Johannes Adam Krämer, born in Mittelsinn in 1877, who later worked as a postal secretary.",
+        "Margaretha was widowed on August 1, 1900, when her husband died in Mittelsinn. She survived him by nearly twenty-nine years.",
+        "Margaretha died on June 8, 1929, in Würzburg, Bavaria, Germany, at the age of 85. She is commemorated on the shared Krämer–Lazarus family gravestone at Hauptfriedhof Würzburg, where her name appears as Marg. Krämer alongside her birth and death years, 1843–1929."
+    ]
+},
 
+{
+    "id": "johann-michael-wolf-1849",
+    "first_name": "Johann",
+    "middle_name": "Michael",
+    "last_name": "Wolf",
+    "family_lines": [
+        "kramer"
+    ],
+    "birth_year": 1849,
+    "birth_date": "1849-05-21",
+    "birth_place": "Mittelsinn, Bavaria, Germany",
+    "death_year": 1925,
+    "death_date": "1925-10-26",
+    "death_place": "Mittelsinn, Bavaria, Germany",
+    "father": null,
+    "mother": null,
+    "spouses": ["dorothea-roth-1854"],
+    "biography": [
+        "Johann Michael Wolf was born on May 21, 1849, in Mittelsinn, Bavaria, Germany, the son of Adam Wolf and Anna Maria Diener. His birth and parentage are documented in entry number 14 on printed page 15 of the Krämer–Neubert family Ahnenpass. He was of the Evangelical Lutheran faith.",
+        "Johann Michael married Dorothea Roth on March 29, 1875, in Mittelsinn. Their marriage is documented in entry 14/15 of the family Ahnenpass. His occupation is recorded as Erbhofbauer, a term referring to a hereditary farm holder.",
+        "Among their children was Anna Wolf, born in Mittelsinn in 1877, who later married Johannes Adam Krämer and became the mother of Adam Johannes Krämer.",
+        "Johann Michael died on October 26, 1925, in Mittelsinn, Bavaria, Germany, at the age of 76. His death is recorded in the family Ahnenpass. His burial location and cause of death have not yet been established."
+    ]
+},
+
+{
+    "id": "dorothea-roth-1854",
+    "first_name": "Dorothea",
+    "last_name": "Roth",
+    "family_lines": [
+        "kramer"
+    ],
+    "birth_year": 1854,
+    "birth_date": "1854-12-23",
+    "birth_place": "Mittelsinn, Bavaria, Germany",
+    "death_year": 1938,
+    "death_date": "1938-11-09",
+    "death_place": "Mittelsinn, Bavaria, Germany",
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "johann-michael-wolf-1849"
+    ],
+    "biography": [
+        "Dorothea Roth was born on December 23, 1854, in Mittelsinn, Bavaria, Germany, the daughter of Johannes Roth and Katharina Roth. Her birth and parentage are documented in entry number 15 on printed page 15 of the Krämer–Neubert family Ahnenpass. She was of the Evangelical Lutheran faith.",
+        "Dorothea married Johann Michael Wolf on March 29, 1875, in Mittelsinn, at the age of 20. Their marriage is documented in entry 14/15 of the family Ahnenpass. Her husband's occupation is recorded as Erbhofbauer, or hereditary farm holder.",
+        "Among their children was Anna Wolf, born in Mittelsinn in 1877, who later married Johannes Adam Krämer and became the mother of Adam Johannes Krämer.",
+        "Dorothea's daughter Anna died in 1911. Dorothea was widowed on October 26, 1925, when her husband died in Mittelsinn.",
+        "Dorothea died on November 9, 1938, in Mittelsinn, Bavaria, Germany, at the age of 83. Her death is recorded in the family Ahnenpass. Her burial location and cause of death have not yet been established."
+    ]
+}
 ]
