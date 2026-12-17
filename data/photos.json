@@ -440,6 +440,19 @@
   "date": "",
   "location": "Moreland Memorial Park, Maryland",
   "caption": "Shared gravestone of Joseph L. Jackson (1918–1992) and Mary C. Jackson (1916–1995) at Moreland Memorial Park, Maryland. The marker bears the inscription 'Together Forever.'"
+},
+
+{
+    "id": "kramer_lazarus_family_gravestone",
+    "file": "kramer_lazarus_family_gravestone.jpg",
+    "type": "grave",
+    "title": "Krämer–Lazarus Family Gravestone",
+    "people": [
+        "johannes-adam-kramer-1877"
+    ],
+    "date": "",
+    "location": "Hauptfriedhof Würzburg, Würzburg, Bavaria, Germany",
+    "caption": "Shared Krämer–Lazarus family gravestone at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. The monument commemorates Marg. Krämer (1843–1929), Babette Krämer (1869–1945), Hans Krämer (1877–1947), Grete Lazarus née Krämer (1907–1989), Karl Lazarus (1903–1995), and Heli Lazarus (1936–2008). Photograph from the Krämer family photograph collection."
 }
 
 

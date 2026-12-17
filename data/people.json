@@ -841,6 +841,8 @@
     "birth_place": "Schweinfurt, Bavaria, Germany",
     "death_year": 1969,
     "death_place": "Baltimore, Maryland, United States",
+    "father": "johannes-adam-kramer-1877",
+    "mother": "anna-wolf-1877",
     "spouses": [
       "susie-catherine-webster-1902"
     ],
@@ -1343,5 +1345,56 @@
       "Susan died on February 10, 1911, at Deal Island, Maryland, at the reported age of 68. Her death certificate identifies her as Susie Webster and records pneumonia following la grippe as the cause of death. Her son, Snead Webster, provided the information for the certificate.",
       "Susan was buried on February 12, 1911, at Saint John's Cemetery on Deal Island, beside her second husband, William Jacob Webster, who died in 1910. Their adjacent gravestones identify them as 'MOTHER' and 'FATHER,' respectively."
     ]
-  }
+  },
+  {
+    "id": "johannes-adam-kramer-1877",
+    "first_name": "Johannes",
+    "middle_name": "Adam",
+    "last_name": "Krämer",
+    "family_lines": [
+        "kramer"
+    ],
+    "birth_year": 1877,
+    "birth_date": "1877-12-08",
+    "birth_place": "Mittelsinn, Bavaria, Germany",
+    "death_year": 1947,
+    "death_date": null,
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": ["anna-wolf-1877"],
+    "biography": [
+        "Johannes Adam Krämer was born on December 8, 1877, in Mittelsinn, Bavaria, Germany, the son of Johannes Krämer and Margarethe Meyer. His birth and parentage are documented in entry number 6 of the Krämer–Neubert family Ahnenpass. He was of the Evangelical Lutheran faith.",
+        "Johannes married Anna Wolf on January 20, 1903, in Mittelsinn. Their marriage is documented in entry 6/7 of the Ahnenpass, which identifies his occupation as Postsekretär, or postal secretary.",
+        "Their son, Adam Johannes Krämer, was born on December 8, 1903, in Schweinfurt, Bavaria, Germany, on his father's twenty-sixth birthday.",
+        "Johannes died in 1947 and is buried at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. His exact date and place of death have not yet been established."
+    ]
+},
+
+{
+    "id": "anna-wolf-1877",
+    "first_name": "Anna",
+    "last_name": "Wolf",
+    "family_lines": [
+        "kramer"
+    ],
+    "birth_year": 1877,
+    "birth_date": "1877-08-11",
+    "birth_place": "Mittelsinn, Bavaria, Germany",
+    "death_year": 1911,
+    "death_date": "1911-02-18",
+    "death_place": "Würzburg, Bavaria, Germany",
+    "father": null,
+    "mother": null,
+    "spouses": [
+        "johannes-adam-kramer-1877"
+    ],
+    "biography": [
+        "Anna Wolf was born on August 11, 1877, in Mittelsinn, Bavaria, Germany, the daughter of Johann Michael Wolf and Dorothea Roth. Her birth and parentage are documented in entry number 7 of the Krämer–Neubert family Ahnenpass. She was of the Evangelical Lutheran faith.",
+        "Anna married Johannes Adam Krämer on January 20, 1903, in Mittelsinn. Their marriage is documented in entry 6/7 of the Ahnenpass.",
+        "Their son, Adam Johannes Krämer, was born on December 8, 1903, in Schweinfurt, Bavaria, Germany.",
+        "Anna died on February 18, 1911, in Würzburg, Bavaria, Germany, at the age of 33. Her son Adam was seven years old at the time of her death. Her burial location and cause of death have not yet been established."
+    ]
+}
+
 ]

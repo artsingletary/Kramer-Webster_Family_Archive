@@ -1706,5 +1706,29 @@
         "documents": [
             "1884_william_daniel_vice_president_newspaper.jpg"
         ]
-    }
+    },
+    {
+    "id": "kraemer_neubert_ahnenpass",
+    "type": "family_history",
+    "title": "Krämer–Neubert Family Ahnenpass (Ancestor Passport)",
+    "people": [
+        "adam-johannes-kramer-1903",
+        "johannes-adam-kramer-1877",
+        "anna-wolf-1877"
+    ],
+    "date": "",
+    "location": "Bavaria, Germany",
+    "description": "Historical German Ahnenpass (Ancestor Passport) assembled by Kate Krämer Neubert, sister of Adam Johannes Krämer and wife of Fritz Neubert, according to family recollection. The document is believed to have been compiled before or during World War II and records multiple generations of the Krämer and Neubert family lines. It contains handwritten genealogical entries documenting births, marriages, deaths, occupations, religious affiliations, and places of residence, including entries bearing official certification stamps. The original German document is preserved separately from subsequent family transcriptions and translations. The exact compilation date remains to be established.",
+    "supports": [
+        "Documentation of multiple generations of the Krämer and Neubert families.",
+        "Recorded ancestral relationships within both family lines.",
+        "Historical birth, marriage, and death information.",
+        "Historical occupations and places of residence.",
+        "Research into the Krämer family's ancestral connections to Mittelsinn, Bavaria, Germany."
+    ],
+    "documents": [
+        "kraemer_neubert_ahnenpass.pdf"
+    ]
+}
+
 ]
