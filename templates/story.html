@@ -69,9 +69,13 @@
             {% endif %}
 
             {% if section.photo %}
-            <figure>
-                <img src="{{ media_url }}/photos/{{ section.photo }}"
-                     alt="{{ section.caption | default('Family photograph') }}">
+            <figure class="story-figure story-figure-{{ section.photo_size | default('large') }}">
+                <a href="{{ media_url }}/photos/{{ section.photo }}"
+                   target="_blank" rel="noopener noreferrer">
+                    <img src="{{ media_url }}/photos/{{ section.photo }}"
+                         alt="{{ section.caption | default('Family photograph') }}"
+                         loading="lazy">
+                </a>
 
                 {% if section.caption %}
                 <figcaption>{{ section.caption }}</figcaption>

@@ -862,3 +862,49 @@ footer {
 .related-story-link:hover {
     text-decoration: underline;
 }
+
+/* Responsive story illustrations */
+
+.story-section .story-figure {
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+.story-section .story-figure-small {
+    max-width: 350px;
+}
+
+.story-section .story-figure-medium {
+    max-width: 450px;
+}
+
+.story-section .story-figure-large {
+    max-width: 650px;
+}
+
+.story-section .story-figure-wide {
+    max-width: 900px;
+}
+
+.story-figure a {
+    display: block;
+}
+
+.story-figure img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 4px;
+}
+
+.story-figure figcaption {
+    margin: 12px auto 0;
+    font-size: 0.9rem;
+    font-style: italic;
+    line-height: 1.5;
+    color: #555;
+    text-align: center;
+}

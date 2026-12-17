@@ -1350,9 +1350,10 @@
     "id": "johannes-adam-kramer-1877",
     "first_name": "Johannes",
     "middle_name": "Adam",
+    "nickname": "Hans",
     "last_name": "Krämer",
     "family_lines": [
-        "kramer"
+      "kramer"
     ],
     "birth_year": 1877,
     "birth_date": "1877-12-08",
@@ -1362,14 +1363,16 @@
     "death_place": null,
     "father": "johannes-kramer-1830",
     "mother": "margaretha-meyer-1843",
-    "spouses": ["anna-wolf-1877"],
+    "spouses": [
+      "anna-wolf-1877"
+    ],
     "biography": [
-        "Johannes Adam Krämer was born on December 8, 1877, in Mittelsinn, Bavaria, Germany, the son of Johannes Krämer and Margarethe Meyer. His birth and parentage are documented in entry number 6 of the Krämer–Neubert family Ahnenpass. He was of the Evangelical Lutheran faith.",
-        "Johannes married Anna Wolf on January 20, 1903, in Mittelsinn. Their marriage is documented in entry 6/7 of the Ahnenpass, which identifies his occupation as Postsekretär, or postal secretary.",
-        "Their son, Adam Johannes Krämer, was born on December 8, 1903, in Schweinfurt, Bavaria, Germany, on his father's twenty-sixth birthday.",
-        "Johannes died in 1947 and is buried at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. His exact date and place of death have not yet been established."
+      "Johannes Adam “Hans” Krämer was born on December 8, 1877, in Mittelsinn, Bavaria, Germany, the son of Johannes Krämer and Margaretha Meyer. His birth and parentage are documented in entry number 6 of the Krämer–Neubert family Ahnenpass. He was of the Evangelical Lutheran faith.",
+      "Johannes married Anna Wolf on January 20, 1903, in Mittelsinn. Their marriage is documented in entry 6/7 of the Ahnenpass, which identifies his occupation as Postsekretär, or postal secretary.",
+      "Their son, Adam Johannes Krämer, was born on December 8, 1903, in Schweinfurt, Bavaria, Germany, on his father's twenty-sixth birthday.",
+      "Johannes died in 1947 and is buried at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. His exact date and place of death have not yet been established."
     ]
-},
+  },
 
 {
     "id": "anna-wolf-1877",
