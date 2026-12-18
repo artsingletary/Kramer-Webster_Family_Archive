@@ -1,22 +1,30 @@
-# macOS files
-.DS_Store
-
-# Python cache
+# Python generated files
 __pycache__/
 *.pyc
 
-# Temporary files
+# macOS files
+.DS_Store
+
+# VS Code temporary files
 tempCodeRunnerFile.py
+
+# Python virtual environments
+.venv/
+venv/
+
+# Genealogy media stored in AWS S3
+/photos/
+/documents/
+/docs/photos/
+/docs/documents/
 
 # Local editor settings
 .vscode/
 
+# Local backups
 docs_old_backup/
 documents_old_backup/
 photos_old_backup/
 data/people_backup.json
 data/sources_backup.json
 .git-singletary-backup/
-
-# Python virtual environment
-.venv/
