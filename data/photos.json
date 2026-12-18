@@ -430,7 +430,11 @@
     "title": "Krämer–Lazarus Family Gravestone",
     "people": [
       "margaretha-meyer-1843",
-      "johannes-adam-kramer-1877"
+      "johannes-adam-kramer-1877",
+      "babette-kramer-1869",
+      "gretel-kramer-1907",
+      "karl-lazarus-1903",
+      "wilhelmina-lazarus-1936"
     ],
     "date": "",
     "location": "Hauptfriedhof Würzburg, Würzburg, Bavaria, Germany",
@@ -454,7 +458,8 @@
     "type": "family",
     "title": "Babette, Wilma and Hans Krämer",
     "people": [
-      "johannes-adam-kramer-1877"
+      "johannes-adam-kramer-1877",
+      "babette-kramer-1869"
     ],
     "date": "",
     "location": "",
@@ -466,10 +471,143 @@
     "type": "family",
     "title": "Hans and Babette Krämer",
     "people": [
-      "johannes-adam-kramer-1877"
+      "johannes-adam-kramer-1877",
+      "babette-kramer-1869"
     ],
     "date": "",
     "location": "",
     "caption": "Johannes Adam “Hans” Krämer (1877–1947) with his second wife, Babette Krämer (1869–1945), standing together in a wooded setting. Babette's maiden surname is currently unknown. AI-assisted restoration of an original photograph from the Krämer family photograph collection. The original photograph date and location are unknown."
+  },
+  {
+    "id": "hans_babette_kramer_family_group",
+    "file": "hans_babette_kramer_family_group.jpg",
+    "type": "family",
+    "title": "Hans and Babette Krämer at an Outdoor Gathering",
+    "people": [
+      "johannes-adam-kramer-1877",
+      "babette-kramer-1869"
+    ],
+    "date": "",
+    "location": "",
+    "caption": "Johannes Adam “Hans” Krämer (far left), holding a dog, and his second wife, Babette Krämer, standing beside him, with other individuals at an outdoor gathering. The remaining individuals have not yet been identified. This photograph appears to have been taken on the same occasion as another photograph of Hans and Babette outdoors, based on their matching clothing. The exact date and location are unknown. Photograph from the Krämer family photograph collection."
+  },
+  {
+    "id": "babette_kramer_outdoors",
+    "file": "babette_kramer_outdoors.jpg",
+    "type": "family",
+    "title": "Babette and Hans Krämer Outdoors",
+    "people": [
+      "babette-kramer-1869",
+      "johannes-adam-kramer-1877"
+    ],
+    "date": "",
+    "location": "",
+    "caption": "Babette Krämer in the foreground with her husband, Johannes Adam “Hans” Krämer, standing behind her with a cigar. This photograph appears to have been taken on the same occasion as the accompanying group photograph, in which Hans and Babette are wearing the same clothing. The exact date and location are unknown. Photograph from the Krämer family photograph collection."
+  },
+  {
+    "id": "hans_kramer_portrait",
+    "file": "hans_kramer_portrait.jpg",
+    "type": "portrait",
+    "title": "Portrait of Johannes Adam “Hans” Krämer",
+    "people": [
+      "johannes-adam-kramer-1877"
+    ],
+    "date": "",
+    "location": "",
+    "caption": "Portrait of Johannes Adam “Hans” Krämer (1877–1947), wearing round spectacles, a suit, and a tie. Hans worked for the German postal service and, according to family recollections, served on the railway postal route between Nürnberg and Frankfurt am Main. The exact photograph date and location are unknown. Photograph from the Krämer family photograph collection."
+  },
+  {
+    "id": "hans_gretchen_kramer",
+    "file": "hans_gretchen_kramer.jpg",
+    "type": "family",
+    "title": "Hans and Gretchen Krämer",
+    "people": [
+      "johannes-adam-kramer-1877"
+    ],
+    "date": "",
+    "location": "",
+    "caption": "Johannes Adam “Hans” Krämer (right) standing outdoors with his sister, Gretchen Krämer (left). The exact photograph date and location are unknown. Photograph from the Krämer family photograph collection."
+  },
+  {
+    "id": "hermann_alisia_lazarus_gravestone",
+    "file": "hermann_alisia_lazarus_gravestone.jpg",
+    "type": "grave",
+    "title": "Hermann and Alisia Lazarus Gravestone",
+    "people": [
+      "hermann-lazarus-1938",
+      "alisia-weber-1941"
+    ],
+    "date": "",
+    "location": "Friedhof Burggrumbach, Burggrumbach, Bavaria, Germany",
+    "caption": "Shared gravestone of Hermann “Hermes” Lazarus (1938–2016) and Alisia Weber Lazarus (1941–2020) at Friedhof Burggrumbach, Burggrumbach, Bavaria, Germany. The monument features individual photographic portraits of the couple and a decorative anchor."
+  },
+  {
+    "id": "dirk_alisia_sue_cindy_heike_family",
+    "file": "dirk_alisia_sue_cindy_heike_family.jpg",
+    "type": "family",
+    "title": "Krämer–Lazarus Family Gathering",
+    "people": [
+      "dirk-johannes-lazarus-1967",
+      "alisia-weber-1941",
+      "susie-catherine-webster-1902",
+      "heike-aloisia-lazarus-1968"
+    ],
+    "date": "",
+    "location": "",
+    "caption": "Members of the Krämer and Lazarus families gathered outside a residence. From left to right: Dirk Johannes Lazarus, Alisia Weber Lazarus, Sue Catherine Webster Krämer, Cindy Kramer, and Heike Aloisia Lazarus."
+  },
+  {
+    "id": "hermann_alisia_lazarus_wedding",
+    "file": "hermann_alisia_lazarus_wedding.jpg",
+    "type": "family",
+    "title": "Wedding Portrait of Hermann Lazarus and Alisia Weber",
+    "people": [
+      "hermann-lazarus-1938",
+      "alisia-weber-1941"
+    ],
+    "date": "",
+    "location": "",
+    "caption": "Formal wedding portrait of Hermann “Hermes” Lazarus and Alisia Weber. Alisia is wearing a lace wedding dress and veil and holding a bridal bouquet, while Hermann is dressed in a dark suit with a white bow tie. The exact wedding date and location have not yet been established."
+  },
+  {
+    "id": "hermann_lazarus_portrait",
+    "file": "hermann_lazarus_portrait.jpg",
+    "type": "portrait",
+    "title": "Portrait of Hermann “Hermes” Lazarus",
+    "people": [
+      "hermann-lazarus-1938"
+    ],
+    "date": "",
+    "location": "",
+    "caption": "Formal studio portrait of Hermann “Hermes” Lazarus (1938–2016), wearing a suit and patterned tie. The photograph date and location are unknown."
+  },
+  {
+    "id": "kramer_lazarus_family_gathering",
+    "file": "kramer_lazarus_family_gathering.jpg",
+    "type": "family",
+    "title": "Krämer and Lazarus Family Gathering",
+    "people": [
+      "karl-lazarus-1903",
+      "adam-johannes-kramer-1903",
+      "gretel-kramer-1907",
+      "susie-catherine-webster-1902",
+      "hermann-lazarus-1938"
+    ],
+    "date": "",
+    "location": "",
+    "caption": "Members of the Krämer and Lazarus families gathered outdoors. From left to right: Karl Lazarus, Adam Johannes Krämer, Gretel Krämer Lazarus, Sue Catherine Webster Krämer, and Hermann “Hermes” Lazarus. The photograph brings together members of the German and American branches of the Krämer family."
+  },
+  {
+    "id": "karl_gretel_lazarus_house",
+    "file": "karl_gretel_lazarus_house.jpg",
+    "type": "family",
+    "title": "Former Home of Karl and Gretel Lazarus",
+    "people": [
+      "karl-lazarus-1903",
+      "gretel-kramer-1907"
+    ],
+    "date": "",
+    "location": "Oberdürrbach, Bavaria, Germany (probable)",
+    "caption": "Former home of Karl Lazarus and Gretel Krämer Lazarus, believed to be located in Oberdürrbach near Würzburg, Bavaria, Germany. According to family photograph notes, the house faced down the mountainside. The photograph date is unknown."
   }
 ]

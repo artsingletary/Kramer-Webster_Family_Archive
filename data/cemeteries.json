@@ -654,73 +654,77 @@
     "description": "Hauptfriedhof Würzburg is the main cemetery in Würzburg, Bavaria, Germany.",
     "findagrave_url": "https://www.findagrave.com/cemetery/2204207/hauptfriedhof-w%C3%BCrzburg",
     "burials": [
-    {
+      {
         "name": "Karl Beck",
         "last_name": "Beck",
         "years": "1911–1978",
         "findagrave_url": "https://www.findagrave.com/memorial/139321718/karl_beck",
         "note": "Husband of Grandaunt"
-    },
-    {
+      },
+      {
         "name": "Louise Wilhelmine Kramer Beck",
         "last_name": "Beck",
         "years": "1911–2008",
         "findagrave_url": "https://www.findagrave.com/memorial/138830108/louise_wilhelmine_beck",
         "note": "Grandaunt"
-    },
-    {
+      },
+      {
         "name": "Sebastian Beck",
         "last_name": "Beck",
         "years": "1857–1942",
         "findagrave_url": "https://www.findagrave.com/memorial/139331283/sebastian_beck",
         "note": "Father-in-Law of Grandaunt"
-    },
-    {
+      },
+      {
         "name": "Babette Kramer",
         "last_name": "Kramer",
         "years": "1869–1945",
         "findagrave_url": "https://www.findagrave.com/memorial/138791093/babette_kramer",
-        "note": "Wife of Great Grandfather"
-    },
-    {
+        "note": "Wife of Great Grandfather",
+        "person_id": "babette-kramer-1869"
+      },
+      {
         "person_id": "johannes-adam-kramer-1877",
         "name": "Johannes Adam \"Hans\" Kramer",
         "last_name": "Kramer",
         "years": "1877–1947",
         "findagrave_url": "https://www.findagrave.com/memorial/99845091/johannes_%22hans%22_adam_kramer",
         "note": "Great Grandfather"
-    },
-    {
+      },
+      {
         "person_id": "margaretha-meyer-1843",
         "name": "Margaretha Meyer Kramer",
         "last_name": "Kramer",
         "years": "1843–1929",
         "findagrave_url": "https://www.findagrave.com/memorial/138790686/margaretha_kramer",
         "note": "2nd Great Grandmother"
-    },
-    {
+      },
+      {
         "name": "Gretel Kramer Lazarus",
         "last_name": "Lazarus",
         "years": "1907–1989",
         "findagrave_url": "https://www.findagrave.com/memorial/138791592/gretel_lazarus",
-        "note": "Grandaunt"
-    },
-    {
+        "note": "Grandaunt",
+        "person_id": "gretel-kramer-1907"
+      },
+      {
         "name": "Karl Lazarus",
         "last_name": "Lazarus",
         "years": "1903–1995",
         "findagrave_url": "https://www.findagrave.com/memorial/138792132/karl_lazarus",
-        "note": "Husband of Grandaunt"
-    },
-    {
+        "note": "Husband of Grandaunt",
+        "person_id": "karl-lazarus-1903"
+      },
+      {
         "name": "Wilhelmina \"Heli\" Lazarus",
         "last_name": "Lazarus",
         "years": "1936–2008",
         "findagrave_url": "https://www.findagrave.com/memorial/138792484/wilhelmina_lazarus",
-        "note": "1st Cousin 1x Removed"
-    }
-  ]
- },
+        "note": "1st Cousin 1x Removed",
+        "person_id": "wilhelmina-lazarus-1936"
+      }
+    ]
+  },
  {
     "id": "loudon-park-cemetery",
     "name": "Loudon Park Cemetery",
@@ -1706,6 +1710,37 @@
         "years": "1962–1992",
         "findagrave_url": "https://www.findagrave.com/memorial/106464104/sharon-elizabeth-kramer",
         "note": "1st Cousin"
+      }
+    ]
+  },
+  {
+    "id": "friedhof-burggrumbach",
+    "name": "Friedhof Burggrumbach",
+    "city": "Burggrumbach",
+    "county": "Würzburg",
+    "state": "Bavaria",
+    "country": "Germany",
+    "address": "Burggrumbacher Straße, 97294 Burggrumbach, Germany",
+    "latitude": 49.87124,
+    "longitude": 10.03411,
+    "description": "Friedhof Burggrumbach is located in Burggrumbach, Landkreis Würzburg, Bavaria, Germany. Hermann Lazarus and his wife, Alisia Weber Lazarus, are buried here beneath a shared gravestone.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/2718302/friedhof-burggrumbach",
+    "burials": [
+      {
+        "name": "Hermann \"Hermes\" Lazarus",
+        "last_name": "Lazarus",
+        "years": "1938–2016",
+        "findagrave_url": "",
+        "note": "1st Cousin 1x Removed",
+        "person_id": "hermann-lazarus-1938"
+      },
+      {
+        "name": "Alisia Weber Lazarus",
+        "last_name": "Lazarus",
+        "years": "1941–2020",
+        "findagrave_url": "",
+        "note": "Wife of 1st Cousin 1x Removed",
+        "person_id": "alisia-weber-1941"
       }
     ]
   }

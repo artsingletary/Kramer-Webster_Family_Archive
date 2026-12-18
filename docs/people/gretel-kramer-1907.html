@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-HEEEWCFZD1";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("kramer-webster-analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("kramer-webster-analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gretel Krämer | Kramer-Webster Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Kramer-Webster Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Gretel Krämer</h1>
+
+
+            <p><strong>1907–1989</strong></p>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        June 2, 1907
+
+
+
+                        — Würzburg, Bavaria, Germany
+
+                </p>
+
+
+
+
+                 <p>
+                    <strong>Died:</strong>
+                    September 4, 1989
+
+
+                        — Germany
+
+                 </p>
+
+
+
+                <p>
+                    <strong>Buried:</strong>
+                    <a href="../cemeteries/hauptfriedhof-wurzburg.html">
+                        Hauptfriedhof Würzburg
+                    </a>
+                    — Würzburg,
+                     County,
+                    Bavaria
+                </p>
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+                <p>
+                    <strong>Father:</strong>
+
+                    <a href="johannes-adam-kramer-1877.html">
+                        Johannes Adam "Hans" Krämer
+                    </a>
+                </p>
+
+
+
+
+                <p>
+                    <strong>Mother:</strong>
+
+                    <a href="anna-wolf-1877.html">
+                        Anna Wolf
+                    </a>
+                </p>
+
+
+
+
+                <h3>Siblings</h3>
+
+                <ul>
+
+
+
+                        <li>
+                            <a href="adam-johannes-kramer-1903.html">
+                                Adam Johannes Krämer
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="karl-lazarus-1903.html">
+                              Karl Lazarus
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+                <h3>Children</h3>
+
+                <ul>
+
+                        <li>
+                            <a href="wilhelmina-lazarus-1936.html">
+                                Wilhelmina "Heli" Lazarus
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="hermann-lazarus-1938.html">
+                                Hermann "Hermes" Lazarus
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+                <p>No military service information has been added.</p>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Gretel Krämer was born on June 2, 1907, in Würzburg, Bavaria, Germany, the daughter of Johannes Adam “Hans” Krämer and Anna Wolf.</p>
+
+                 <p>Gretel was three years old when her mother died on February 18, 1911. Her father subsequently married Babette, who became her stepmother.</p>
+
+                 <p>Gretel married Karl Lazarus (1903–1995). Their exact marriage date and location have not yet been established.</p>
+
+                 <p>Karl and Gretel lived near Würzburg, Bavaria, Germany, in what is believed to have been Oberdürrbach. A photograph of their former home has been preserved in the family photograph collection.</p>
+
+                 <p>Gretel and Karl had two children: Wilhelmina “Heli” Lazarus, born on March 25, 1936, in Würzburg, and Hermann “Hermes” Lazarus, born on May 25, 1938, in Germany.</p>
+
+                 <p>Gretel died on September 4, 1989, in Germany, at the age of 82. She is buried at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. Her name appears as Grete Lazarus, née Krämer, on the shared Krämer–Lazarus family gravestone alongside her husband, daughter Heli, father, stepmother, and other family members.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                <div class="photo-gallery">
+
+
+
+                        <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/kramer_lazarus_family_gathering.jpg"
+                            alt="Members of the Krämer and Lazarus families gathered outdoors. From left to right: Karl Lazarus, Adam Johannes Krämer, Gretel Krämer Lazarus, Sue Catherine Webster Krämer, and Hermann “Hermes” Lazarus. The photograph brings together members of the German and American branches of the Krämer family."
+                        >
+
+
+                            <figcaption>
+                                Members of the Krämer and Lazarus families gathered outdoors. From left to right: Karl Lazarus, Adam Johannes Krämer, Gretel Krämer Lazarus, Sue Catherine Webster Krämer, and Hermann “Hermes” Lazarus. The photograph brings together members of the German and American branches of the Krämer family.
+                            </figcaption>
+
+
+                        </figure>
+
+
+
+                        <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/karl_gretel_lazarus_house.jpg"
+                            alt="Former home of Karl Lazarus and Gretel Krämer Lazarus, believed to be located in Oberdürrbach near Würzburg, Bavaria, Germany. According to family photograph notes, the house faced down the mountainside. The photograph date is unknown."
+                        >
+
+
+                            <figcaption>
+                                Former home of Karl Lazarus and Gretel Krämer Lazarus, believed to be located in Oberdürrbach near Würzburg, Bavaria, Germany. According to family photograph notes, the house faced down the mountainside. The photograph date is unknown.
+                            </figcaption>
+
+
+                        </figure>
+
+
+
+                </div>
+
+
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Grave &amp; Burial</h2>
+
+            <div class="photo-gallery">
+
+
+
+                    <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/kramer_lazarus_family_gravestone.jpg"
+                            alt="Shared Krämer–Lazarus family gravestone at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. The monument commemorates Marg. Krämer (1843–1929), Babette Krämer (1869–1945), Hans Krämer (1877–1947), Grete Lazarus née Krämer (1907–1989), Karl Lazarus (1903–1995), and Heli Lazarus (1936–2008). Photograph from the Krämer family photograph collection."
+                        >
+
+
+
+                            <figcaption>
+                                Shared Krämer–Lazarus family gravestone at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. The monument commemorates Marg. Krämer (1843–1929), Babette Krämer (1869–1945), Hans Krämer (1877–1947), Grete Lazarus née Krämer (1907–1989), Karl Lazarus (1903–1995), and Heli Lazarus (1936–2008). Photograph from the Krämer family photograph collection.
+
+
+                                    <br>
+                                    Hauptfriedhof Würzburg, Würzburg, Bavaria, Germany
+
+
+                            </figcaption>
+
+
+
+                    </figure>
+
+
+
+            </div>
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+        <p>
+            No sources have been added yet.
+        </p>
+
+
+    </section>
+
+
+
+    </main>
+
+
+    <footer>
+        Kramer-Webster Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

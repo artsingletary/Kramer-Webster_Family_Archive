@@ -1364,14 +1364,17 @@
     "father": "johannes-kramer-1830",
     "mother": "margaretha-meyer-1843",
     "spouses": [
-      "anna-wolf-1877"
+      "anna-wolf-1877",
+      "babette-kramer-1869"
     ],
     "biography": [
       "Johannes Adam “Hans” Krämer was born on December 8, 1877, in Mittelsinn, Bavaria, Germany, the son of Johannes Krämer and Margaretha Meyer. His birth and parentage are documented in entry number 6 of the Krämer–Neubert family Ahnenpass. He was of the Evangelical Lutheran faith.",
       "Johannes married Anna Wolf on January 20, 1903, in Mittelsinn. Their marriage is documented in entry 6/7 of the Ahnenpass, which identifies his occupation as Postsekretär, or postal secretary.",
+      "According to family recollections, Hans worked as a railway postal worker in the German railway postal service (Bahnpost), serving aboard trains on the route between Nürnberg (Nuremberg) and Frankfurt am Main. The railway postal service played an important role in transporting, sorting, and processing mail between German cities.",
       "Their son, Adam Johannes Krämer, was born on December 8, 1903, in Schweinfurt, Bavaria, Germany, on his father's twenty-sixth birthday.",
       "Johannes died in 1947 and is buried at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. His exact date and place of death have not yet been established."
-    ]
+    ],
+    "profile_photo": "hans_kramer_portrait.jpg"
   },
 
 {
@@ -1500,5 +1503,217 @@
         "Dorothea's daughter Anna died in 1911. Dorothea was widowed on October 26, 1925, when her husband died in Mittelsinn.",
         "Dorothea died on November 9, 1938, in Mittelsinn, Bavaria, Germany, at the age of 83. Her death is recorded in the family Ahnenpass. Her burial location and cause of death have not yet been established."
     ]
-}
+},
+  {
+    "id": "babette-kramer-1869",
+    "first_name": "Babette",
+    "middle_name": "",
+    "last_name": "Krämer",
+    "family_lines": [
+      "kramer"
+    ],
+    "birth_year": 1869,
+    "birth_date": null,
+    "birth_place": null,
+    "death_year": 1945,
+    "death_date": null,
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": [
+      "johannes-adam-kramer-1877"
+    ],
+    "biography": [
+      "Babette was born in 1869. Her maiden surname, exact date of birth, birthplace, and parentage have not yet been established. She became the second wife of Johannes Adam “Hans” Krämer following the death of his first wife, Anna Wolf, in 1911. Their exact marriage date is currently unknown.",
+      "Babette held a special place in the Krämer family. Her stepson, Adam Johannes Krämer, held her in particularly high regard. According to family recollections, he later named his daughter, Bette Ann Krämer, in her honor. This lasting tribute reflects the affection he had for his stepmother after establishing his own family in the United States.",
+      "Babette's life came to a tragic end in 1945 in connection with the bombing of Würzburg on March 16, 1945, during the final months of World War II. According to family recollections, an attempt was made to rescue her through a broken window, and she died as a result of her injuries. Whether she died on the day of the bombing or sometime afterward has not yet been established.",
+      "Babette is buried at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. Her name and years of birth and death appear on the Krämer–Lazarus family gravestone alongside those of her husband and other members of the family."
+    ],
+    "profile_photo": "babette_kramer_portrait_restored.png"
+  },
+  {
+    "id": "gretel-kramer-1907",
+    "first_name": "Gretel",
+    "last_name": "Krämer",
+    "family_lines": [
+      "kramer"
+    ],
+    "birth_year": 1907,
+    "birth_date": "1907-06-02",
+    "birth_place": "Würzburg, Bavaria, Germany",
+    "death_year": 1989,
+    "death_date": "1989-09-04",
+    "death_place": "Germany",
+    "father": "johannes-adam-kramer-1877",
+    "mother": "anna-wolf-1877",
+    "spouses": [
+      "karl-lazarus-1903"
+    ],
+    "biography": [
+      "Gretel Krämer was born on June 2, 1907, in Würzburg, Bavaria, Germany, the daughter of Johannes Adam “Hans” Krämer and Anna Wolf.",
+      "Gretel was three years old when her mother died on February 18, 1911. Her father subsequently married Babette, who became her stepmother.",
+      "Gretel married Karl Lazarus (1903–1995). Their exact marriage date and location have not yet been established.",
+      "Karl and Gretel lived near Würzburg, Bavaria, Germany, in what is believed to have been Oberdürrbach. A photograph of their former home has been preserved in the family photograph collection.",
+      "Gretel and Karl had two children: Wilhelmina “Heli” Lazarus, born on March 25, 1936, in Würzburg, and Hermann “Hermes” Lazarus, born on May 25, 1938, in Germany.",
+      "Gretel died on September 4, 1989, in Germany, at the age of 82. She is buried at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. Her name appears as Grete Lazarus, née Krämer, on the shared Krämer–Lazarus family gravestone alongside her husband, daughter Heli, father, stepmother, and other family members."
+    ]
+  },
+  {
+    "id": "karl-lazarus-1903",
+    "first_name": "Karl",
+    "last_name": "Lazarus",
+    "family_lines": [
+      "kramer"
+    ],
+    "birth_year": 1903,
+    "birth_date": "1903-12-03",
+    "birth_place": "Amorbach, Bavaria, Germany",
+    "death_year": 1995,
+    "death_date": "1995-05-13",
+    "death_place": "Germany",
+    "father": null,
+    "mother": null,
+    "spouses": [
+      "gretel-kramer-1907"
+    ],
+    "biography": [
+      "Karl Lazarus was born on December 3, 1903, in Amorbach, Bavaria, Germany.",
+      "He married Gretel Krämer, the daughter of Johannes Adam “Hans” Krämer and Anna Wolf. Karl and Gretel had two children: Wilhelmina “Heli” Lazarus, born in 1936, and Hermann “Hermes” Lazarus, born in 1938.",
+      "According to family recollections, Karl served in the military during World War II. Details concerning his branch of service, military unit, rank, and period of service have not yet been established.",
+      "Karl and Gretel lived near Würzburg, Bavaria, Germany, in what is believed to have been Oberdürrbach. A photograph of their former home has been preserved in the family photograph collection.",
+      "Karl survived his wife by nearly six years. He died on May 13, 1995, in Germany, at the age of 91.",
+      "He is buried at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. His name appears on the shared Krämer–Lazarus family gravestone alongside his wife, daughter Heli, and other members of the family."
+    ]
+  },
+  {
+    "id": "wilhelmina-lazarus-1936",
+    "first_name": "Wilhelmina",
+    "nickname": "Heli",
+    "last_name": "Lazarus",
+    "family_lines": [
+      "kramer"
+    ],
+    "birth_year": 1936,
+    "birth_date": "1936-03-25",
+    "birth_place": "Würzburg, Bavaria, Germany",
+    "death_year": 2008,
+    "death_date": "2008-08-27",
+    "death_place": "Oberdürrbach, Bavaria, Germany",
+    "father": "karl-lazarus-1903",
+    "mother": "gretel-kramer-1907",
+    "spouses": [],
+    "biography": [
+      "Wilhelmina “Heli” Lazarus was born on March 25, 1936, in Würzburg, Bavaria, Germany, the daughter of Karl Lazarus and Gretel Krämer. She had a younger brother, Hermann “Hermes” Lazarus.",
+      "Heli had one daughter, Susanne Lazarus.",
+      "Heli died on August 27, 2008, in Oberdürrbach, Bavaria, Germany, at the age of 72. She is buried at Hauptfriedhof Würzburg, where her name appears on the shared Krämer–Lazarus family gravestone alongside her parents and other family members."
+    ]
+  },
+  {
+    "id": "hermann-lazarus-1938",
+    "first_name": "Hermann",
+    "nickname": "Hermes",
+    "last_name": "Lazarus",
+    "family_lines": [
+      "kramer"
+    ],
+    "birth_year": 1938,
+    "birth_date": "1938-05-25",
+    "birth_place": "Germany",
+    "death_year": 2016,
+    "death_date": "2016-09-11",
+    "death_place": "Germany",
+    "father": "karl-lazarus-1903",
+    "mother": "gretel-kramer-1907",
+    "spouses": [
+      "alisia-weber-1941"
+    ],
+    "biography": [
+      "Hermann “Hermes” Lazarus was born on May 25, 1938, in Germany, the son of Karl Lazarus and Gretel Krämer. He had an older sister, Wilhelmina “Heli” Lazarus.",
+      "Hermann married Alisia Weber (1941–2020). They had two children, Dirk Johannes Lazarus and Heike Aloisia Lazarus.",
+      "Hermann died on September 11, 2016, in Germany, at the age of 78.",
+      "He is buried alongside his wife at Friedhof Burggrumbach in Burggrumbach, Bavaria, Germany. Their shared gravestone features individual photographic portraits of the couple and a decorative anchor."
+    ],
+    "profile_photo": "hermann_lazarus_portrait.jpg"
+  },
+  {
+    "id": "alisia-weber-1941",
+    "first_name": "Alisia",
+    "last_name": "Weber",
+    "family_lines": [
+      "kramer"
+    ],
+    "birth_year": 1941,
+    "birth_date": "1941-08-07",
+    "birth_place": null,
+    "death_year": 2020,
+    "death_date": "2020-11-30",
+    "death_place": null,
+    "father": null,
+    "mother": null,
+    "spouses": [
+      "hermann-lazarus-1938"
+    ],
+    "biography": [
+      "Alisia Weber was born on August 7, 1941. Her birthplace and parentage have not yet been established.",
+      "She married Hermann “Hermes” Lazarus, the son of Karl Lazarus and Gretel Krämer. They had two children, Dirk Johannes Lazarus and Heike Aloisia Lazarus.",
+      "Alisia survived her husband by just over four years. She died on November 30, 2020, at the age of 79.",
+      "She is buried alongside her husband at Friedhof Burggrumbach in Burggrumbach, Bavaria, Germany. Their shared gravestone features individual photographic portraits and records their years of birth and death."
+    ]
+  },
+  {
+    "id": "susanne-lazarus-1961",
+    "first_name": "Susanne",
+    "last_name": "Lazarus",
+    "family_lines": [
+      "kramer"
+    ],
+    "birth_year": 1961,
+    "birth_date": null,
+    "birth_place": null,
+    "death_year": null,
+    "death_date": null,
+    "death_place": null,
+    "father": null,
+    "mother": "wilhelmina-lazarus-1936",
+    "spouses": [],
+    "biography": []
+  },
+  {
+    "id": "dirk-johannes-lazarus-1967",
+    "first_name": "Dirk",
+    "middle_name": "Johannes",
+    "last_name": "Lazarus",
+    "family_lines": [
+      "kramer"
+    ],
+    "birth_year": 1967,
+    "birth_date": null,
+    "birth_place": null,
+    "death_year": null,
+    "death_date": null,
+    "death_place": null,
+    "father": "hermann-lazarus-1938",
+    "mother": "alisia-weber-1941",
+    "spouses": [],
+    "biography": []
+  },
+  {
+    "id": "heike-aloisia-lazarus-1968",
+    "first_name": "Heike",
+    "middle_name": "Aloisia",
+    "last_name": "Lazarus",
+    "family_lines": [
+      "kramer"
+    ],
+    "birth_year": 1968,
+    "birth_date": null,
+    "birth_place": null,
+    "death_year": null,
+    "death_date": null,
+    "death_place": null,
+    "father": "hermann-lazarus-1938",
+    "mother": "alisia-weber-1941",
+    "spouses": [],
+    "biography": []
+  }
 ]
