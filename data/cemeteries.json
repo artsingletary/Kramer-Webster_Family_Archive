@@ -1620,5 +1620,93 @@
             "note": "1st Cousin 5x Removed"
         }
     ]
-}
+},
+{
+  "id": "evangelist-lutheran-cemetery",
+  "name": "Evangelist Lutheran Cemetery",
+  "city": "Baltimore",
+  "county": "",
+  "state": "Maryland",
+  "country": "USA",
+  "address": "6115 O'Donnell Street, Baltimore, MD",
+  "latitude": 39.28138,
+  "longitude": -76.54262,
+  "description": "Evangelist Lutheran Cemetery is located on O'Donnell Street in Baltimore City, Maryland. Members of the Smearman family connected to the Kramer family line are buried here.",
+  "findagrave_url": "https://www.findagrave.com/cemetery/80939/evangelist-lutheran-cemetery",
+  "burials": [
+    {
+      "name": "Charles \"Bucky\" Smearman",
+      "last_name": "Smearman",
+      "years": "1897–1957",
+      "findagrave_url": "https://www.findagrave.com/memorial/263806325/charles-smearman",
+      "note": "1st Cousin 2x Removed"
+    },
+    {
+      "name": "Jessie B. Lord Smearman",
+      "last_name": "Smearman",
+      "years": "1891–1957",
+      "findagrave_url": "https://www.findagrave.com/memorial/263806354/jessie_b-smearman",
+      "note": "Wife of 1st Cousin 2x Removed"
+    },
+    {
+      "name": "John Christopher Smearman",
+      "last_name": "Smearman",
+      "years": "1853–1917",
+      "findagrave_url": "https://www.findagrave.com/memorial/263806289/john-c-smearman",
+      "note": "Husband of Great Grandaunt"
+    },
+    {
+      "name": "Louise Kramer Smearman",
+      "last_name": "Smearman",
+      "years": "1869–1953",
+      "findagrave_url": "https://www.findagrave.com/memorial/238656678/louise_smearman",
+      "note": "Great Grandaunt"
+    }
+  ]
+},
+  {
+    "id": "arlington-national-cemetery",
+    "name": "Arlington National Cemetery",
+    "city": "Arlington",
+    "county": "Arlington",
+    "state": "Virginia",
+    "country": "USA",
+    "address": "1 Memorial Avenue, Arlington, VA 22211",
+    "latitude": 38.882683,
+    "longitude": -77.068373,
+    "description": "Arlington National Cemetery is a United States military cemetery located in Arlington County, Virginia, across the Potomac River from Washington, D.C. Robert Adam Kramer is buried here.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/49269/arlington-national-cemetery",
+    "burials": [
+      {
+        "name": "Robert Adam Kramer",
+        "last_name": "Kramer",
+        "years": "1936–2012",
+        "person_id": "robert-adam-kramer-1936",
+        "findagrave_url": "https://www.findagrave.com/memorial/99844437/robert-adam-kramer",
+        "note": "Uncle"
+      }
+    ]
+  },
+  {
+    "id": "mountain-view-cemetery",
+    "name": "Mountain View Cemetery",
+    "city": "Marriottsville",
+    "county": "Howard",
+    "state": "Maryland",
+    "country": "USA",
+    "address": "2030 Mt View Rd, Marriottsville, MD 21104",
+    "latitude": 39.3144,
+    "longitude": -76.9369,
+    "description": "Mountain View Cemetery is located in Marriottsville, Maryland. Sharon Elizabeth Kramer is buried here.",
+    "findagrave_url": "https://www.findagrave.com/cemetery/81275/mountain-view-cemetery",
+    "burials": [
+      {
+        "name": "Sharon Elizabeth Kramer",
+        "last_name": "Kramer",
+        "years": "1962–1992",
+        "findagrave_url": "https://www.findagrave.com/memorial/106464104/sharon-elizabeth-kramer",
+        "note": "1st Cousin"
+      }
+    ]
+  }
 ]
