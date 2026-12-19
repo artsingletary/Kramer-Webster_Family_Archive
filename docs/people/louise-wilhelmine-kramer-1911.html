@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-HEEEWCFZD1";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("kramer-webster-analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("kramer-webster-analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Louise Wilhelmine "Wilma" Krämer | Kramer-Webster Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Kramer-Webster Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Louise Wilhelmine "Wilma" Krämer</h1>
+
+
+            <p><strong>1911–2008</strong></p>
+
+
+
+
+            <div class="profile-photo">
+
+                <img
+                    src="https://d178o4jx4gplm.cloudfront.net/photos/wilma_kramer_portrait.png"
+                     alt="Louise Wilhelmine "Wilma" Krämer"
+                 >
+
+            </div>
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        February 2, 1911
+
+
+
+                        — Würzburg, Bavaria, Germany
+
+                </p>
+
+
+
+
+                 <p>
+                    <strong>Died:</strong>
+                    January 24, 2008
+
+
+                        — Frankfurt, Germany
+
+                 </p>
+
+
+
+                <p>
+                    <strong>Buried:</strong>
+                    <a href="../cemeteries/hauptfriedhof-wurzburg.html">
+                        Hauptfriedhof Würzburg
+                    </a>
+                    — Würzburg,
+                     County,
+                    Bavaria
+                </p>
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+                <p>
+                    <strong>Father:</strong>
+
+                    <a href="johannes-adam-kramer-1877.html">
+                        Johannes Adam "Hans" Krämer
+                    </a>
+                </p>
+
+
+
+
+                <p>
+                    <strong>Mother:</strong>
+
+                    <a href="anna-wolf-1877.html">
+                        Anna Wolf
+                    </a>
+                </p>
+
+
+
+
+                <h3>Siblings</h3>
+
+                <ul>
+
+
+
+                        <li>
+                            <a href="adam-johannes-kramer-1903.html">
+                                Adam Johannes Krämer
+                            </a>
+                        </li>
+
+
+
+                        <li>
+                            <a href="gretel-kramer-1907.html">
+                                Gretel Krämer
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="johann-karl-beck-1911.html">
+                              Johann Karl Beck
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+                <h3>Children</h3>
+
+                <ul>
+
+                        <li>
+                            <a href="edeltraud-beck-1944.html">
+                                Edeltraud "Traudel" Beck
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+                <p>No military service information has been added.</p>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Louise Wilhelmine “Wilma” Krämer was born on February 2, 1911, in Würzburg, Bavaria, Germany, the daughter of Johannes Adam “Hans” Krämer and Anna Wolf.</p>
+
+                 <p>Her mother died on February 18, 1911, when Wilma was just sixteen days old. Her father subsequently married Babette, who became Wilma's stepmother. A surviving family photograph shows Wilma together with her father and stepmother.</p>
+
+                 <p>Wilma was the younger sister of Adam Johannes Krämer, who emigrated to the United States, and Gretel Krämer, who married Karl Lazarus and remained in Germany.</p>
+
+                 <p>According to family recollections, Wilma worked as a nurse. She married Johann Karl Beck (1911–1978), who served in the military during World War II. Their exact marriage date and location have not yet been established.</p>
+
+                 <p>Wilma and Karl had one daughter, Edeltraud “Traudel” Beck, born in 1944.</p>
+
+                 <p>The Beck family spent a period of time living in California, United States, where they are believed to have resided in Santa Barbara. In 1963, Wilma's niece, Bette Ann Kramer, visited the family in California. Several surviving family photographs document this period, including photographs from Bette's visit. A separate photograph shows Wilma wearing a traditional nursing uniform and cap alongside another nurse.</p>
+
+                 <p>Wilma survived her husband by nearly thirty years. She died on January 24, 2008, in Frankfurt, Germany, at the age of 96.</p>
+
+                 <p>She is buried at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. Her name appears as Wilma Beck on the shared Beck family gravestone alongside her husband and his parents, Sebastian and Anna Beck.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                <div class="photo-gallery">
+
+
+
+                        <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/babette_wilma_hans_kramer_restored.png"
+                            alt="Babette Krämer (left), Louise Wilhelmine “Wilma” Krämer (center), and Johannes Adam “Hans” Krämer (right) in a family sitting room. Wilma was Hans's daughter, and Babette was his second wife. Babette is holding a white cat, and Hans is seated beside a piano. AI-assisted restoration of an original photograph from the Krämer family photograph collection. The original photograph date and location are unknown."
+                        >
+
+
+                            <figcaption>
+                                Babette Krämer (left), Louise Wilhelmine “Wilma” Krämer (center), and Johannes Adam “Hans” Krämer (right) in a family sitting room. Wilma was Hans's daughter, and Babette was his second wife. Babette is holding a white cat, and Hans is seated beside a piano. AI-assisted restoration of an original photograph from the Krämer family photograph collection. The original photograph date and location are unknown.
+                            </figcaption>
+
+
+                        </figure>
+
+
+
+                        <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/wilma_kramer_beck_nurse.jpg"
+                            alt="Louise Wilhelmine “Wilma” Krämer Beck (left) with an unidentified fellow nurse. Both women are wearing white nursing uniforms and traditional nurses' caps. The photograph is believed to have been taken in California during the period when the Beck family lived in the United States."
+                        >
+
+
+                            <figcaption>
+                                Louise Wilhelmine “Wilma” Krämer Beck (left) with an unidentified fellow nurse. Both women are wearing white nursing uniforms and traditional nurses' caps. The photograph is believed to have been taken in California during the period when the Beck family lived in the United States.
+                            </figcaption>
+
+
+                        </figure>
+
+
+
+                        <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/kramer_neubert_family_gathering.jpg"
+                            alt="Members of the Krämer and Neubert families gathered around a dining table. From left to right: Louise Wilhelmine “Wilma” Krämer Beck, Gretel Krämer Lazarus, Adam Johannes Krämer, Katharina “Kate” Krämer Neubert, Fritz Neubert, and Sue Catherine Webster Krämer. The photograph brings together members of the German and American branches of the Krämer family and is believed to have been taken in Germany."
+                        >
+
+
+                            <figcaption>
+                                Members of the Krämer and Neubert families gathered around a dining table. From left to right: Louise Wilhelmine “Wilma” Krämer Beck, Gretel Krämer Lazarus, Adam Johannes Krämer, Katharina “Kate” Krämer Neubert, Fritz Neubert, and Sue Catherine Webster Krämer. The photograph brings together members of the German and American branches of the Krämer family and is believed to have been taken in Germany.
+                            </figcaption>
+
+
+                        </figure>
+
+
+
+                        <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/traudel_karl_wilma_beck.jpg"
+                            alt="The Beck family pictured together in a landscaped garden. From left to right: Edeltraud “Traudel” Beck, Johann Karl Beck, and Louise Wilhelmine “Wilma” Krämer Beck. The photograph is believed to have been taken in California around 1963."
+                        >
+
+
+                            <figcaption>
+                                The Beck family pictured together in a landscaped garden. From left to right: Edeltraud “Traudel” Beck, Johann Karl Beck, and Louise Wilhelmine “Wilma” Krämer Beck. The photograph is believed to have been taken in California around 1963.
+                            </figcaption>
+
+
+                        </figure>
+
+
+
+                        <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/1963_wilma_beck_bette_kramer.jpg"
+                            alt="Louise Wilhelmine “Wilma” Krämer Beck (left) and her niece, Bette Ann Kramer (right), standing beside an automobile in California in 1963. Mountains are visible in the background. The photograph was taken during Bette's visit to the Beck family."
+                        >
+
+
+                            <figcaption>
+                                Louise Wilhelmine “Wilma” Krämer Beck (left) and her niece, Bette Ann Kramer (right), standing beside an automobile in California in 1963. Mountains are visible in the background. The photograph was taken during Bette's visit to the Beck family.
+                            </figcaption>
+
+
+                        </figure>
+
+
+
+                </div>
+
+
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Grave &amp; Burial</h2>
+
+            <div class="photo-gallery">
+
+
+
+                    <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/karl_wilma_beck_gravestone.jpg"
+                            alt="Shared family gravestone of Johann Karl Beck (1911–1978), Louise Wilhelmine “Wilma” Krämer Beck (1911–2008), Sebastian Beck (1857–1942), and Anna Beck (1868–1933) at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany."
+                        >
+
+
+
+                            <figcaption>
+                                Shared family gravestone of Johann Karl Beck (1911–1978), Louise Wilhelmine “Wilma” Krämer Beck (1911–2008), Sebastian Beck (1857–1942), and Anna Beck (1868–1933) at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany.
+
+
+                                    <br>
+                                    Hauptfriedhof Würzburg, Würzburg, Bavaria, Germany
+
+
+                            </figcaption>
+
+
+
+                    </figure>
+
+
+
+            </div>
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+        <p>
+            No sources have been added yet.
+        </p>
+
+
+    </section>
+
+
+
+    </main>
+
+
+    <footer>
+        Kramer-Webster Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

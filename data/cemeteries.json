@@ -655,25 +655,28 @@
     "findagrave_url": "https://www.findagrave.com/cemetery/2204207/hauptfriedhof-w%C3%BCrzburg",
     "burials": [
       {
-        "name": "Karl Beck",
+        "name": "Johann Karl Beck",
         "last_name": "Beck",
         "years": "1911–1978",
         "findagrave_url": "https://www.findagrave.com/memorial/139321718/karl_beck",
-        "note": "Husband of Grandaunt"
+        "note": "Husband of Grandaunt",
+        "person_id": "johann-karl-beck-1911"
       },
       {
-        "name": "Louise Wilhelmine Kramer Beck",
+        "name": "Louise Wilhelmine “Wilma” Krämer Beck",
         "last_name": "Beck",
         "years": "1911–2008",
         "findagrave_url": "https://www.findagrave.com/memorial/138830108/louise_wilhelmine_beck",
-        "note": "Grandaunt"
+        "note": "Grandaunt",
+        "person_id": "louise-wilhelmine-kramer-1911"
       },
       {
         "name": "Sebastian Beck",
         "last_name": "Beck",
         "years": "1857–1942",
         "findagrave_url": "https://www.findagrave.com/memorial/139331283/sebastian_beck",
-        "note": "Father-in-Law of Grandaunt"
+        "note": "Father-in-Law of Grandaunt",
+        "person_id": "sebastian-beck-1857"
       },
       {
         "name": "Babette Kramer",
@@ -722,6 +725,14 @@
         "findagrave_url": "https://www.findagrave.com/memorial/138792484/wilhelmina_lazarus",
         "note": "1st Cousin 1x Removed",
         "person_id": "wilhelmina-lazarus-1936"
+      },
+      {
+        "name": "Anna Beck",
+        "last_name": "Beck",
+        "years": "1868–1933",
+        "findagrave_url": "",
+        "note": "Mother-in-Law of Grandaunt",
+        "person_id": "anna-beck-1868"
       }
     ]
   },

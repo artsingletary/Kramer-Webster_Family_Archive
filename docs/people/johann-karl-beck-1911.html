@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<!-- Google Analytics 4 - Consent Controlled -->
+<script>
+    const GA_MEASUREMENT_ID = "G-HEEEWCFZD1";
+
+    function loadGoogleAnalytics() {
+        if (window.gaAnalyticsLoaded) return;
+
+        window.gaAnalyticsLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+
+        window.gtag = function () {
+            window.dataLayer.push(arguments);
+        };
+
+        gtag("js", new Date());
+        gtag("config", GA_MEASUREMENT_ID);
+
+        const script = document.createElement("script");
+        script.async = true;
+        script.src =
+            "https://www.googletagmanager.com/gtag/js?id=" +
+            GA_MEASUREMENT_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // Load Analytics only if consent was previously granted.
+    try {
+        if (localStorage.getItem("kramer-webster-analytics-consent") === "accepted") {
+            loadGoogleAnalytics();
+        }
+    } catch (error) {
+        // Analytics remains disabled if storage is unavailable.
+    }
+</script>
+
+
+<!-- Analytics Cookie Consent Banner -->
+<style>
+    #cookie-consent-banner {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #f8f7f3;
+        border-top: 2px solid #b8a58c;
+        padding: 15px 25px;
+        box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.12);
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #cookie-consent-banner p {
+        margin: 0;
+        flex: 1;
+        min-width: 240px;
+        color: #333;
+    }
+
+    #cookie-consent-banner a {
+        color: #3d4b3a;
+        text-decoration: underline;
+    }
+
+    #cookie-consent-banner button {
+        padding: 9px 18px;
+        border: 1px solid #8a6c48;
+        border-radius: 5px;
+        background: #fff;
+        color: #333;
+        cursor: pointer;
+    }
+
+    #cookie-consent-banner button:hover {
+        background: #f0e7d8;
+    }
+
+    #cookie-consent-banner button:focus-visible {
+        outline: 2px solid #3d4b3a;
+        outline-offset: 2px;
+    }
+</style>
+
+
+<!-- Cookie Consent Banner Behavior -->
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+        // Create the banner.
+        const banner = document.createElement("div");
+        banner.id = "cookie-consent-banner";
+        banner.setAttribute("role", "region");
+        banner.setAttribute("aria-label", "Analytics cookie preferences");
+
+        // Create the message.
+        const message = document.createElement("p");
+        message.textContent =
+            "This website uses optional analytics cookies to understand visitor activity. ";
+
+        // Create the Privacy Notice link.
+        const privacyLink = document.createElement("a");
+        privacyLink.textContent = "Privacy Notice";
+
+        // Use the correct relative path for each page.
+        const inSubdirectory =
+            window.location.pathname.includes("/people/") ||
+            window.location.pathname.includes("/stories/");
+
+        privacyLink.href = inSubdirectory
+            ? "../privacy.html"
+            : "privacy.html";
+
+        message.appendChild(privacyLink);
+
+        // Create the Accept button.
+        const acceptButton = document.createElement("button");
+        acceptButton.type = "button";
+        acceptButton.textContent = "Accept";
+
+        // Create the Reject button.
+        const rejectButton = document.createElement("button");
+        rejectButton.type = "button";
+        rejectButton.textContent = "Reject";
+
+        // Add everything to the banner.
+        banner.append(message, acceptButton, rejectButton);
+        document.body.appendChild(banner);
+
+        // Check for an existing consent choice.
+        let consent = null;
+
+        try {
+            consent = localStorage.getItem("kramer-webster-analytics-consent");
+        } catch (error) {
+            // Storage may be unavailable.
+        }
+
+        // Show the banner if no choice has been saved.
+        if (consent !== "accepted" && consent !== "rejected") {
+            banner.style.display = "flex";
+        }
+
+        // Accept analytics cookies.
+        acceptButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "accepted");
+
+                banner.style.display = "none";
+                loadGoogleAnalytics();
+            } catch (error) {
+                // Do not enable analytics if consent cannot be saved.
+            }
+        });
+
+
+        // Reject analytics cookies.
+        rejectButton.addEventListener("click", function () {
+            try {
+                localStorage.setItem("kramer-webster-analytics-consent", "rejected");
+
+                // Disable further Google Analytics collection.
+                window["ga-disable-" + GA_MEASUREMENT_ID] = true;
+
+                document.cookie.split(";").forEach(function (cookie) {
+                    const name = cookie.split("=")[0].trim();
+
+                    if (name === "_ga" || name.startsWith("_ga_")) {
+                        // Clear host-only cookies.
+                        document.cookie =
+                        name + "=; Max-Age=0; path=/";
+
+                        // Clear cookies scoped to this website's domain.
+                         document.cookie =
+                            name +
+                            "=; Max-Age=0; path=/; domain=artsingletary.github.io";
+                    }
+                });
+
+                banner.style.display = "none";
+
+                // Stop the previously loaded Analytics session.
+                window.location.reload();
+
+            } catch (error) {
+                // Analytics remains disabled if storage is unavailable.
+            }
+        });
+
+
+    });
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Johann Karl Beck | Kramer-Webster Family Archive</title>
+
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Kramer-Webster Family Archive</h1>
+
+        <p>
+            Preserving our family's history for future generations
+        </p>
+    </header>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../family-tree.html">Family Tree</a>
+        <a href="../photos.html">Photos</a>
+        <a href="../stories.html">Stories</a>
+        <a href="../documents.html">Documents</a>
+        <a href="../cemeteries.html">Cemeteries</a>
+    </nav>
+
+    <main>
+
+        <p>
+            <a href="../index.html">← Back to Family Members</a>
+        </p>
+
+        <h1>Johann Karl Beck</h1>
+
+
+            <p><strong>1911–1978</strong></p>
+
+
+
+
+            <div class="profile-photo">
+
+                <img
+                    src="https://d178o4jx4gplm.cloudfront.net/photos/karl_beck_portrait.png"
+                     alt="Johann Karl Beck"
+                 >
+
+            </div>
+
+
+
+        <section class="person-section">
+
+            <h2>Life Events</h2>
+
+                <p>
+                    <strong>Born:</strong>
+
+
+                        December 16, 1911
+
+
+
+                        — Würzburg, Bavaria, Germany
+
+                </p>
+
+
+
+
+                 <p>
+                    <strong>Died:</strong>
+                    May 23, 1978
+
+
+                        — Germany
+
+                 </p>
+
+
+
+                <p>
+                    <strong>Buried:</strong>
+                    <a href="../cemeteries/hauptfriedhof-wurzburg.html">
+                        Hauptfriedhof Würzburg
+                    </a>
+                    — Würzburg,
+                     County,
+                    Bavaria
+                </p>
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Family</h2>
+
+
+                <p>
+                    <strong>Father:</strong>
+
+                    <a href="sebastian-beck-1857.html">
+                        Sebastian Beck
+                    </a>
+                </p>
+
+
+
+
+                <p>
+                    <strong>Mother:</strong>
+
+                    <a href="anna-beck-1868.html">
+                        Anna Beck
+                    </a>
+                </p>
+
+
+
+
+
+                <p>
+                    <strong>Spouse:</strong>
+                </p>
+
+                <ul>
+
+                        <li>
+                            <a href="louise-wilhelmine-kramer-1911.html">
+                              Louise Wilhelmine "Wilma" Krämer
+                            </a>
+                        </li>
+
+                </ul>
+
+
+
+
+                <h3>Children</h3>
+
+                <ul>
+
+                        <li>
+                            <a href="edeltraud-beck-1944.html">
+                                Edeltraud "Traudel" Beck
+                            </a>
+                        </li>
+
+
+
+                </ul>
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Military Service</h2>
+
+
+
+
+
+
+
+
+                         <p>
+                            <strong>Conflict:</strong>
+                            World War II
+                        </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        <p>
+                            <strong>Research Notes:</strong>
+                            According to family recollections, Karl served in the German military during World War II. His branch of service, military unit, rank, and exact period of service have not yet been established.
+                        </p>
+
+
+
+
+
+
+        </section>
+
+        <section class="person-section">
+
+            <h2>Biography</h2>
+
+
+
+
+                 <p>Johann Karl Beck, known as Karl, was born on December 16, 1911, in Würzburg, Bavaria, Germany, the son of Sebastian Beck and Anna Beck.</p>
+
+                 <p>He married Louise Wilhelmine “Wilma” Krämer, the daughter of Johannes Adam “Hans” Krämer and Anna Wolf. Through his marriage, Karl became part of the extended Krämer family of Würzburg.</p>
+
+                 <p>According to family recollections, Karl served in the military during World War II. Details concerning his branch of service, military unit, rank, and period of service have not yet been established.</p>
+
+                 <p>Karl and Wilma had one daughter, Edeltraud “Traudel” Beck, born in 1944.</p>
+
+                 <p>Karl and Wilma lived for a period of time in California, United States, with their daughter Traudel. According to family recollections, they are believed to have lived in Santa Barbara. In 1963, Wilma's niece, Bette Ann Kramer, visited the family in California. Several photographs from the family collection are believed to have been taken during this visit. The exact dates of the Beck family's residence in the United States have not yet been established.</p>
+
+                 <p>Karl died on May 23, 1978, in Germany at the age of 66.</p>
+
+                 <p>He is buried at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany. His name appears as Karl Beck on the shared Beck family gravestone alongside his wife and parents.</p>
+
+
+
+
+        </section>
+
+
+        <section class="person-section">
+
+            <h2>Photos</h2>
+
+
+
+                <div class="photo-gallery">
+
+
+
+                        <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/traudel_karl_beck_bette_kramer.jpg"
+                            alt="From left to right: Edeltraud “Traudel” Beck, Johann Karl Beck, and Bette Ann Kramer standing in front of an ornate architectural archway. The photograph is believed to have been taken in California during Bette's 1963 visit."
+                        >
+
+
+                            <figcaption>
+                                From left to right: Edeltraud “Traudel” Beck, Johann Karl Beck, and Bette Ann Kramer standing in front of an ornate architectural archway. The photograph is believed to have been taken in California during Bette's 1963 visit.
+                            </figcaption>
+
+
+                        </figure>
+
+
+
+                        <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/traudel_karl_wilma_beck.jpg"
+                            alt="The Beck family pictured together in a landscaped garden. From left to right: Edeltraud “Traudel” Beck, Johann Karl Beck, and Louise Wilhelmine “Wilma” Krämer Beck. The photograph is believed to have been taken in California around 1963."
+                        >
+
+
+                            <figcaption>
+                                The Beck family pictured together in a landscaped garden. From left to right: Edeltraud “Traudel” Beck, Johann Karl Beck, and Louise Wilhelmine “Wilma” Krämer Beck. The photograph is believed to have been taken in California around 1963.
+                            </figcaption>
+
+
+                        </figure>
+
+
+
+                </div>
+
+
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Grave &amp; Burial</h2>
+
+            <div class="photo-gallery">
+
+
+
+                    <figure class="gallery-photo">
+
+                        <img
+                            src="https://d178o4jx4gplm.cloudfront.net/photos/karl_wilma_beck_gravestone.jpg"
+                            alt="Shared family gravestone of Johann Karl Beck (1911–1978), Louise Wilhelmine “Wilma” Krämer Beck (1911–2008), Sebastian Beck (1857–1942), and Anna Beck (1868–1933) at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany."
+                        >
+
+
+
+                            <figcaption>
+                                Shared family gravestone of Johann Karl Beck (1911–1978), Louise Wilhelmine “Wilma” Krämer Beck (1911–2008), Sebastian Beck (1857–1942), and Anna Beck (1868–1933) at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany.
+
+
+                                    <br>
+                                    Hauptfriedhof Würzburg, Würzburg, Bavaria, Germany
+
+
+                            </figcaption>
+
+
+
+                    </figure>
+
+
+
+            </div>
+
+        </section>
+
+
+
+
+        <section class="person-section">
+
+            <h2>Sources</h2>
+
+
+
+        <p>
+            No sources have been added yet.
+        </p>
+
+
+    </section>
+
+
+
+    </main>
+
+
+    <footer>
+        Kramer-Webster Family Archive
+
+        <p>
+            <a href="../privacy.html">Privacy Notice</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

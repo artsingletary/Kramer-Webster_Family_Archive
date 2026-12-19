@@ -459,7 +459,8 @@
     "title": "Babette, Wilma and Hans Krämer",
     "people": [
       "johannes-adam-kramer-1877",
-      "babette-kramer-1869"
+      "babette-kramer-1869",
+      "louise-wilhelmine-kramer-1911"
     ],
     "date": "",
     "location": "",
@@ -609,5 +610,88 @@
     "date": "",
     "location": "Oberdürrbach, Bavaria, Germany (probable)",
     "caption": "Former home of Karl Lazarus and Gretel Krämer Lazarus, believed to be located in Oberdürrbach near Würzburg, Bavaria, Germany. According to family photograph notes, the house faced down the mountainside. The photograph date is unknown."
+  },
+  {
+    "id": "karl_wilma_beck_gravestone",
+    "file": "karl_wilma_beck_gravestone.jpg",
+    "type": "grave",
+    "title": "Beck Family Gravestone",
+    "people": [
+      "johann-karl-beck-1911",
+      "louise-wilhelmine-kramer-1911",
+      "sebastian-beck-1857",
+      "anna-beck-1868"
+    ],
+    "date": "",
+    "location": "Hauptfriedhof Würzburg, Würzburg, Bavaria, Germany",
+    "caption": "Shared family gravestone of Johann Karl Beck (1911–1978), Louise Wilhelmine “Wilma” Krämer Beck (1911–2008), Sebastian Beck (1857–1942), and Anna Beck (1868–1933) at Hauptfriedhof Würzburg in Würzburg, Bavaria, Germany."
+  },
+  {
+    "id": "wilma_kramer_beck_nurse",
+    "file": "wilma_kramer_beck_nurse.jpg",
+    "type": "family",
+    "title": "Louise Wilhelmine “Wilma” Krämer Beck in Nursing Uniform",
+    "people": [
+      "louise-wilhelmine-kramer-1911"
+    ],
+    "date": "",
+    "location": "California, United States (probable)",
+    "caption": "Louise Wilhelmine “Wilma” Krämer Beck (left) with an unidentified fellow nurse. Both women are wearing white nursing uniforms and traditional nurses' caps. The photograph is believed to have been taken in California during the period when the Beck family lived in the United States."
+  },
+  {
+    "id": "kramer_neubert_family_gathering",
+    "file": "kramer_neubert_family_gathering.jpg",
+    "type": "family",
+    "title": "Krämer and Neubert Family Gathering",
+    "people": [
+      "louise-wilhelmine-kramer-1911",
+      "gretel-kramer-1907",
+      "adam-johannes-kramer-1903",
+      "susie-catherine-webster-1902"
+    ],
+    "date": "",
+    "location": "Germany (probable)",
+    "caption": "Members of the Krämer and Neubert families gathered around a dining table. From left to right: Louise Wilhelmine “Wilma” Krämer Beck, Gretel Krämer Lazarus, Adam Johannes Krämer, Katharina “Kate” Krämer Neubert, Fritz Neubert, and Sue Catherine Webster Krämer. The photograph brings together members of the German and American branches of the Krämer family and is believed to have been taken in Germany."
+  },
+  {
+    "id": "traudel_karl_beck_bette_kramer",
+    "file": "traudel_karl_beck_bette_kramer.jpg",
+    "type": "family",
+    "title": "Traudel Beck, Karl Beck and Bette Kramer",
+    "people": [
+      "edeltraud-beck-1944",
+      "johann-karl-beck-1911",
+      "bette-ann-kramer"
+    ],
+    "date": "Circa 1963",
+    "location": "California, United States (probable)",
+    "caption": "From left to right: Edeltraud “Traudel” Beck, Johann Karl Beck, and Bette Ann Kramer standing in front of an ornate architectural archway. The photograph is believed to have been taken in California during Bette's 1963 visit."
+  },
+  {
+    "id": "traudel_karl_wilma_beck",
+    "file": "traudel_karl_wilma_beck.jpg",
+    "type": "family",
+    "title": "Karl and Wilma Beck with Their Daughter Traudel",
+    "people": [
+      "edeltraud-beck-1944",
+      "johann-karl-beck-1911",
+      "louise-wilhelmine-kramer-1911"
+    ],
+    "date": "Circa 1963",
+    "location": "California, United States (probable)",
+    "caption": "The Beck family pictured together in a landscaped garden. From left to right: Edeltraud “Traudel” Beck, Johann Karl Beck, and Louise Wilhelmine “Wilma” Krämer Beck. The photograph is believed to have been taken in California around 1963."
+  },
+  {
+    "id": "1963_wilma_beck_bette_kramer",
+    "file": "1963_wilma_beck_bette_kramer.jpg",
+    "type": "family",
+    "title": "Wilma Krämer Beck and Bette Ann Kramer, 1963",
+    "people": [
+      "louise-wilhelmine-kramer-1911",
+      "bette-ann-kramer"
+    ],
+    "date": "1963",
+    "location": "California, United States",
+    "caption": "Louise Wilhelmine “Wilma” Krämer Beck (left) and her niece, Bette Ann Kramer (right), standing beside an automobile in California in 1963. Mountains are visible in the background. The photograph was taken during Bette's visit to the Beck family."
   }
 ]
