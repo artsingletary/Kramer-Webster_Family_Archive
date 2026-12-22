@@ -1733,6 +1733,27 @@
     "documents": [
         "kraemer_neubert_ahnenpass.pdf"
     ]
-}
-
+},
+  {
+    "id": "beck_family_santa_barbara_recollections",
+    "type": "family_history",
+    "title": "Beck Family in Santa Barbara — Family Recollections",
+    "people": [
+      "louise-wilhelmine-kramer-1911",
+      "johann-karl-beck-1911"
+    ],
+    "date": "",
+    "location": "Santa Barbara, California, United States",
+    "description": "Family recollections shared by Bette Ann Kramer with her son, Art Singletary, and recorded in the Kramer-Webster Family Archive in December 2026. Bette recalled that Karl and Wilma Beck moved to Santa Barbara, California, around 1952 and lived there for approximately eleven years. Their daughter was approximately eight years old when they moved. Bette also recalled that Karl had relatives already living in New England. Bette personally visited the Beck family in California in 1963. Shortly after her visit, the family returned to Germany. According to Bette, Wilma had become homesick and missed her sisters. The approximate immigration and return dates have not yet been independently verified through historical records.",
+    "supports": [
+      "Beck family residence in Santa Barbara, California.",
+      "Approximate arrival in California around 1952.",
+      "Approximately eleven years of residence in California.",
+      "Reported presence of Karl Beck's relatives in New England.",
+      "Bette Ann Kramer's visit to the Beck family in 1963.",
+      "Approximate return to Germany around 1963.",
+      "Wilma's homesickness and desire to reunite with her sisters."
+    ],
+    "documents": []
+  }
 ]
