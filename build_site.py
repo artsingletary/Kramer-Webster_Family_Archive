@@ -393,7 +393,7 @@ for person in people:
     })
 
 tree_html = tree_template.render(
-    people=people,
+    people=all_people_sorted,
     people_by_id=people_by_id,
     tree_root=None,
     tree_children=[],
