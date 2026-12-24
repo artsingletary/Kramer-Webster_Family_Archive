@@ -1,214 +1,498 @@
-# Kramer-Webster Family Archive — Project Notes
+# Kramer-Webster Family Archive
 
-## 1. Project Overview
+## Project Purpose
 
-The Kramer-Webster Family Archive is a genealogy website documenting the Kramer and Webster families through individual biographies, family relationships, photographs, historical documents, and family stories.
+Develop and maintain a genealogy website documenting the
+Kramer and Webster families through individual biographies,
+family relationships, photographs, historical documents,
+cemetery listings, family stories, and source citations.
 
-The website is generated using Python, Jinja2 templates, and JSON data files. It produces a static HTML website in the `docs/` directory, intended for publication through GitHub Pages.
+## Repository Architecture
 
-## 2. Project Directory Structure
+- Python generates the static website.
+- Jinja2 templates control website presentation.
+- JSON files are the authoritative genealogical data.
+- GitHub provides version control.
+- GitHub Pages hosts the generated website.
+- OneDrive provides shared local media storage.
+- AWS S3 and CloudFront deliver published media.
 
-```text
-Kramer-Webster_Family_Archive/
-├── build_site.py
-├── sort_people.py
-├── sort_sources.py
-├── PROJECT_NOTES.md
-├── data/
-│   ├── people.json
-│   ├── sources.json
-│   ├── photos.json
-│   └── stories.json
-├── templates/
-├── static/
-├── photos/
-├── documents/
-└── docs/
+## Repository Structure
+
+| Path | Purpose |
+| --- | --- |
+| build_site.py | Static website generation |
+| validate_data.py | Person record validation |
+| sync_media.py | AWS media synchronization |
+| deploy.py | Website deployment utility |
+| sort_people.py | Person record sorting |
+| sort_sources.py | Source record sorting |
+| data/people.json | Individual profiles |
+| data/sources.json | Historical source records |
+| data/photos.json | Photograph metadata |
+| data/stories.json | Family history stories |
+| data/cemeteries.json | Cemetery and burial records |
+| templates/ | Jinja2 HTML templates |
+| static/ | Static website assets |
+| docs/ | Generated website |
+| photos/ | Shared photograph storage |
+| documents/ | Shared historical document storage |
+| requirements.txt | Python dependencies |
+| PROJECT_NOTES.md | Project standards and procedures |
+
+## Authoritative Data
+
+JSON files in the data directory are the authoritative
+genealogical records.
+
+Generated HTML files must not be edited directly.
+Make corrections to the JSON data, Python code, or Jinja2
+templates and regenerate the website.
+
+Review current repository files before proposing changes.
+Do not assume older copies represent the current implementation.
+
+### Legacy Backup Files
+
+The data directory also contains:
+
+- people_backup.json
+- sources_backup.json
+
+These are older backup snapshots, not authoritative
+genealogical records. They are retained pending a
+separate repository cleanup review.
+
+## Genealogy Research Standards
+
+- Never invent names, dates, locations, or relationships.
+- Distinguish documented facts from research conclusions.
+- Identify uncertain information and conflicting evidence.
+- Preserve historical spellings and name variations.
+- Do not establish parent-child relationships without evidence.
+- Document the sources supporting genealogical conclusions.
+- Do not silently resolve conflicting historical records.
+- Preserve intentional cemetery-only records.
+- Do not treat missing information as evidence of an event.
+
+## Person Profile Schema
+
+Every person record must contain the following core fields.
+
+```json
+{
+  "id": "example-person-1850",
+  "first_name": "Example",
+  "middle_name": "",
+  "last_name": "Person",
+  "birth_year": null,
+  "birth_date": null,
+  "birth_place": null,
+  "death_year": null,
+  "death_date": null,
+  "death_place": null,
+  "father": null,
+  "mother": null,
+  "spouses": [],
+  "family_lines": [
+    "webster"
+  ],
+  "biography": []
+}
 ```
 
-- `build_site.py` — Main website generator.
-- `sort_people.py` — Utility script for sorting people records.
-- `sort_sources.py` — Utility script for sorting source records.
-- `data/` — Genealogical information stored in JSON.
-- `templates/` — Jinja2 HTML templates.
-- `static/` — CSS, JavaScript, and other static assets.
-- `photos/` — Original family photographs.
-- `documents/` — Historical document images.
-- `docs/` — Generated website ready for GitHub Pages.
+### Core Field Standards
 
-The repository files are the authoritative implementation. Review current files before modifying the website.
+- Person IDs must be unique and stable.
+- First and last names must be nonempty strings.
+- Unknown middle names use an empty string.
+- Birth and death years use integers or null.
+- Exact dates use YYYY-MM-DD or null.
+- Unknown locations use null.
+- Father and mother contain person IDs or null.
+- Spouses contain a list of person IDs.
+- Family lines contain kramer, webster, or both.
+- Biographies contain a list of paragraph strings.
+- Unknown information must not be invented.
 
-## 3. Website Generation
+A null parent reference means no linked parent profile exists.
+Known parent names may still be documented in the biography.
 
-Run the following command from the repository root:
+### Optional Person Fields
+
+Include optional fields only when meaningful information exists.
+
+| Field | Purpose |
+| --- | --- |
+| nickname | Known nickname |
+| suffix | Name suffix, such as Sr. or Jr. |
+| alternate_names | Historical name variations |
+| birth_year_approximate | Estimated birth year indicator |
+| death_year_approximate | Estimated death year indicator |
+| death_before | Known upper limit for death year |
+| living | Explicit living-person indicator |
+| profile_photo | Profile photograph filename |
+| burial_place | Known burial location |
+| military_service | List of military service records |
+| external_relatives | Family information outside linked profiles |
+
+Do not add empty optional military service sections or null
+profile photograph fields.
+
+Review existing records and templates before introducing
+additional optional fields.
+
+### Generated Fields and Relationships
+
+The website-generation code derives:
+
+- Display names
+- Lifespan labels
+- Children
+- Siblings
+- Linked family relationships
+
+Do not store redundant display_name or years fields.
+
+Children are derived from father and mother references in
+individual person records.
+
+Do not introduce new parents or children lists.
+
+Existing legacy fields may be retained temporarily when
+necessary to preserve unresolved historical information.
+
+### Naming Standards
+
+- Women are generally listed under their maiden or birth surname.
+- Married surnames may appear in biographies and alternate names.
+- Do not assume a maiden surname when it is unknown.
+- Cemetery display names may include married surnames.
+- Use nickname and suffix fields rather than custom display names.
+- Preserve existing person IDs when names or dates are corrected.
+
+### Living Individuals
+
+Protect the privacy of living and potentially living individuals.
+
+When inclusion is appropriate, generally limit information to:
+
+- Name
+- Birth year, when appropriate
+- Established family relationships
+
+Do not add unnecessary exact birth dates, addresses,
+photographs, or personal information.
+
+### Profile Presentation
+
+The Family Tree person selection dropdown includes
+lifespan labels when available.
+
+Military Service sections are displayed only when a
+person has military service information.
+
+Preserve existing military service fields, including
+service number, theater, prisoner-of-war status, and
+detaining power when documented.
+
+## Historical Sources
+
+Historical sources are maintained in data/sources.json.
+
+Review existing source records before adding new entries.
+
+Source records should identify the historical document,
+associated individuals, relevant dates and locations,
+information supported, and associated document filenames.
+
+Obituary descriptions should identify the newspaper when known.
+
+Death certificates and obituaries should generally be associated
+with the individual who is the subject of the record, rather than
+every relative mentioned in the document.
+
+Biographies may still use those records to document relationships.
+
+Preserve text-only sources when document images are unavailable.
+
+## Photograph Standards
+
+Photograph metadata is maintained in data/photos.json.
+
+- Use lowercase filenames with underscores.
+- Use caption for visible photograph descriptions.
+- Preserve original photograph identification information.
+- Associate photographs with positively identified individuals.
+- Do not assume the identity of unidentified people.
+- Grave photographs belong in photos/, not documents/.
+- Grave photograph records use type: grave.
+- Grave photograph captions include the cemetery name.
+
+## Historical Document Standards
+
+Historical document images are stored in documents/.
+
+- Use lowercase filenames with underscores.
+- Prefix historical document filenames with a four-digit year
+  when the year is known.
+- Use descriptive filenames.
+- Avoid unnecessary duplicate media files.
+
+Example:
+
+1910_census_william_s_webster_family.jpg
+
+## Cemetery Standards
+
+Cemetery and burial records are maintained in
+data/cemeteries.json.
+
+- Preserve cemetery-only burial records.
+- Link a burial using person_id when a profile exists.
+- Do not invent a person ID for an uncreated profile.
+- Preserve Find a Grave memorial links.
+- Use historical cemetery names followed by current names
+  in parentheses when appropriate.
+- Preserve documented burial name variations.
+- Distinguish confirmed burial locations from research leads.
+
+## Family Stories
+
+Family history stories are maintained in data/stories.json.
+
+Only stories whose status is published are included in
+the generated website. Draft and unpublished stories
+remain excluded from generated story pages.
+
+- Associate relevant people and historical sources.
+- Clearly distinguish documented history from interpretation.
+- Preserve source attribution.
+- Identify research that remains in progress.
+- Do not present historical illustrations as photographs of
+  specific relatives unless their identification is established.
+
+## Media Storage
+
+Photographs and historical documents are maintained outside Git.
+
+The local photos/ and documents/ directories are symbolic links
+to shared OneDrive genealogy media directories.
+
+GitHub stores code, JSON metadata, templates, and generated HTML.
+
+AWS S3 stores published photographs and historical documents.
+CloudFront provides public media delivery.
+
+AWS configuration:
+
+- Profile: genealogy-archive
+- Region: us-east-2
+- Bucket: kramer-webster-archive-media
+- CloudFront: https://d178o4jx4gplm.cloudfront.net
+
+Do not commit photograph or historical document files to GitHub.
+
+Do not delete remote media automatically during synchronization.
+
+### Media Synchronization
+
+Preview proposed uploads:
+
+```bash
+python sync_media.py
+```
+
+Upload media:
+
+```bash
+python sync_media.py --upload
+```
+
+Run another preview afterward to verify synchronization.
+
+Media uploads are unnecessary for text-only changes.
+
+## Development Environment
+
+The repository is maintained on both the Mac Studio and MacBook.
+
+Each computer has:
+
+- A local Git repository
+- A local Python virtual environment
+- Shared genealogy media through OneDrive
+- AWS command-line configuration
+
+Use the kw-env shell shortcut to enter the project environment.
+
+Synchronize Git and OneDrive before switching computers.
+Avoid simultaneous modifications to shared media.
+
+## Standard Development Workflow
+
+### 1. Synchronize Repository
+
+```bash
+git status
+git pull --ff-only
+```
+
+### 2. Review Existing Data
+
+Inspect relevant JSON records, source evidence, templates,
+and Python code before making changes.
+
+Preserve existing functionality and unrelated records.
+
+### 3. Make Changes
+
+Update the authoritative JSON files, templates, or Python code.
+
+### 4. Validate Data
+
+```bash
+python validate_data.py
+```
+
+Resolve structural errors before publishing.
+
+Research warnings must be reviewed but do not necessarily
+prevent publication.
+
+### 5. Synchronize Media When Required
+
+```bash
+python sync_media.py
+python sync_media.py --upload
+python sync_media.py
+```
+
+### 6. Build Website
 
 ```bash
 python build_site.py
 ```
 
-The script reads the four JSON data files and renders the Jinja2 templates.
+### 7. Review Locally
 
-Generated pages include:
+```bash
+python -m http.server 8000 --directory docs
+```
 
-- Home page (`index.html`)
-- Kramer family listing (`kramer-family.html`)
-- Webster family listing (`webster-family.html`)
-- All-family listing (`all-family.html`)
-- Interactive family tree (`family-tree.html`)
-- Photograph gallery (`photos.html`)
-- Historical documents (`documents.html`)
-- Family stories (`stories.html`)
-- Privacy notice (`privacy.html`)
-- Individual person pages (`people/<person_id>.html`)
-- Individual published story pages (`stories/<story_id>.html`)
+Open http://localhost:8000 in a browser.
 
-The build script copies the `static/`, `photos/`, and `documents/` directories into `docs/`.
+Verify affected biographies, family relationships,
+photographs, historical documents, and navigation.
 
-The corresponding generated asset directories are deleted and recreated during each build. The generated `docs/stories/` directory is also recreated.
+### 8. Review Git Changes
 
-Always edit the source files rather than the generated output.
+```bash
+git status --short
+git diff --check
+git diff --stat
+```
 
-## 4. People Data — data/people.json
+Review new and modified files before staging.
 
-Contains an array of person records.
+### 9. Commit and Push
 
-Confirmed fields in the initial record:
+Stage the intended files, including generated HTML.
 
-- `id` — Unique person identifier.
-- `first_name` — Given name.
-- `middle_name` — Middle name.
-- `last_name` — Surname.
-- `married_name` — Married surname.
-- `nickname` — Nickname.
-- `family_lines` — Array containing `kramer`, `webster`, or both.
-- `profile_photo` — Profile photograph filename.
-- `birth_year` — Birth year.
-- `birth_date` — Full birth date in YYYY-MM-DD format.
-- `death_year` — Death year.
-- `death_date` — Full death date in YYYY-MM-DD format.
-- `biography` — Array of biographical paragraphs.
+Verify staged changes and ensure media files are not tracked.
 
-Additional fields supported by the website generator include:
+```bash
+git diff --cached --check
+git ls-files -- photos documents docs/photos docs/documents
+```
 
-- `father` — Person ID of the father.
-- `mother` — Person ID of the mother.
-- `spouses` — Array of spouse person IDs.
-- `suffix` — Name suffix.
-- `death_before` — Year before which death occurred.
+The media tracking check should return no files.
 
-Parent and spouse references must point to existing person IDs.
+Create a descriptive commit and push to GitHub.
 
-The website derives children and siblings from parent references.
+### 10. Verify Repository Synchronization
 
-Do not add relationships without supporting genealogical evidence.
+```bash
+git fetch origin
+git status
+git log -1 --oneline HEAD
+git log -1 --oneline origin/main
+```
 
-## 5. Sources — data/sources.json
+Confirm the working tree is clean and local and remote
+commit hashes match.
 
-Contains an array of historical source records.
+## Data Validation
 
-Recommended source structure, based on the existing website generator and the established Singletary-Herrin archive conventions:
+The validate_data.py utility currently validates people.json.
 
-- `id` — Unique source identifier.
-- `type` — Record type, such as census, birth, death, marriage, obituary, or military.
-- `title` — Descriptive source title.
-- `people` — Array of associated person IDs.
-- `date` — Record date, where known.
-- `location` — Location associated with the record.
-- `description` — Detailed description of the source.
-- `supports` — Array of facts or claims supported by the source.
-- `documents` — Array of attached historical document filenames.
+It checks:
 
-The website associates sources with people using the `people` array.
+- Required person fields
+- Unique person IDs
+- Core field data types
+- Date formatting
+- Birth and death year consistency
+- Parent references
+- Spouse references and reciprocity
+- Valid family lines
+- Military service structure
+- Legacy fields and unresolved child references
 
-Sources containing document filenames in `documents` appear in the historical documents collection.
+The validator is read-only.
 
-The source record may exist without a document image.
+It returns a nonzero exit status when structural errors exist.
 
-Preserve conflicting information and identify unresolved discrepancies rather than silently resolving them.
+Source, photograph, cemetery, and story validation may be
+expanded in future development.
 
-## 6. Photographs — data/photos.json
+## Outstanding Research and Data Warnings
 
-Contains photograph metadata.
+Baseline established December 24, 2026:
 
-The website associates photographs with individuals using the `people` array.
+- Person profiles: 70
+- Direct ancestors: 21
+- Historical sources: 80
+- Photograph records: 57
+- Cemeteries: 15
+- Family stories: 1
+- Generated HTML files: 81
+- Structural validation errors: 0
+- Research and data warnings: 3
 
-Photographs with `type` set to `grave` are separated from regular photographs on individual person pages and sorted after other photographs in the gallery.
+### Anna Elizabeth Webster
 
-Use `caption` for the visible photograph description.
+Person ID: anna-elizabeth-webster-1868
 
-Gravestone captions should include the cemetery name when known.
+- Referenced spouse: major-carroll-todd-1868
+- Major Carroll Todd does not currently have a linked profile.
+- Existing unresolved spouse reference retained.
 
-Photograph metadata fields beyond those referenced by the current build script should be confirmed against existing templates or future records before being standardized.
+### Gabriel Snead Webster
 
-## 7. Family Stories — data/stories.json
+Person ID: gabriel-snead-webster-1822
 
-Contains family history stories.
+- Referenced spouse: mary-adeline-jones
+- Mary Adeline Jones does not currently have a linked profile.
+- Existing unresolved spouse reference retained.
 
-The website publishes only stories whose `status` is `published` (case-insensitive).
+### Susan A. Windsor
 
-Published stories appear on the stories landing page and receive individual HTML pages based on their IDs.
+Person ID: susan-a-windsor-1843
 
-Stories can reference associated people through a `people` array.
+- Referenced spouse: william-jacob-webster-1836
+- William Jacob Webster does not currently have a linked profile.
+- Existing unresolved spouse reference retained.
 
-Draft or unpublished stories are excluded from the generated stories pages.
+Do not create unsupported profiles or delete unresolved
+historical information merely to eliminate validation warnings.
 
-## 8. File Naming Conventions
+## Development Principles
 
-- Use lowercase filenames with underscores.
-- Prefix historical document filenames with the four-digit year when the document year is known.
-- Example: `1910_webster_family_federal_census.jpg`
-- Use descriptive filenames identifying the person, family, or record.
-- Preserve original spellings and names in historical source descriptions.
-- Include newspaper publication names in obituary descriptions when known.
-- Include cemetery names in gravestone captions when known.
-- Do not invent missing dates or publication details.
-
-## 9. Genealogy Research Standards
-
-- Never invent names, dates, locations, or family relationships.
-- Distinguish verified facts from unconfirmed research leads.
-- Base genealogical conclusions on historical evidence.
-- Preserve original document spellings and conflicting information.
-- Document the source of important biographical claims.
-- Do not create parent-child relationships without supporting evidence.
-- Record uncertainty explicitly when the evidence is incomplete.
-
-## 10. Current Project Status — October 30, 2026
-
-The archive currently contains one person record:
-
-**Susie Catherine Webster (1902–1993)**
-
-- Nickname: Sue.
-- Married surname: Kramer.
-- Person ID: `susie-catherine-webster-1902`.
-- Family lines: Kramer and Webster.
-- Her current biography identifies William Gabriel Snead Webster and Addie Leola Daniel as her parents, and Adam Kramer as her husband.
-- These relatives have not yet been added as separate person records.
-
-Current JSON status:
-
-- `people.json` — One person record.
-- `sources.json` — Empty array.
-- `photos.json` — Empty array.
-- `stories.json` — Empty array.
-
-## 11. Next Planned Work
-
-1. Review and document the 1910 United States Census associated with Sue Webster.
-2. Create a source entry in `data/sources.json` using the established schema.
-3. Add the corresponding census image to `documents/`.
-4. Regenerate the website and verify that the source appears on Sue's profile and the historical documents page.
-5. Continue expanding the Kramer and Webster family profiles using documented historical evidence.
-
-## 12. Development and Continuity Rules
-
-- Consult this file when beginning a new development session.
-- Review the current repository files before proposing modifications.
-- Preserve existing JSON field names and website functionality.
-- Provide complete, valid JSON records when adding or updating data.
-- Explain where new files and code changes belong.
-- Keep source data and generated website output separate.
-- Update these project notes when the architecture, conventions, or project status changes.
-
-The local repository and its Git history are the authoritative sources for the website implementation. ChatGPT conversation history is not a substitute for version-controlled project documentation.
+- Standardize data rather than unnecessarily complicating code.
+- Preserve backward compatibility where practical.
+- Keep person IDs stable.
+- Make targeted, verifiable changes.
+- Validate before publishing.
+- Maintain consistent conventions across both family archives.
+- Update this document when project standards change.
